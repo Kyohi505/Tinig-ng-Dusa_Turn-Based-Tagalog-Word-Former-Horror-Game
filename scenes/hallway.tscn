@@ -1751,6 +1751,12 @@ transform = Transform3D(0.09445583, 0, -0.99552906, 0, 0.99999994, 0, 0.99552906
 [node name="Arm-chair6" parent="Overworld" instance=ExtResource("20_fxf57")]
 transform = Transform3D(0.72964925, 0, -0.68382156, 0, 0.99999994, 0, 0.68382156, 0, 0.72964925, 22.868145, 0.8268603, -19.048727)
 
+[node name="CSGBox3D5" type="CSGBox3D" parent="Overworld"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.786882, 1.743721, -18.364418)
+visible = false
+use_collision = true
+size = Vector3(1, 1, 8.674843)
+
 [node name="Player" parent="." groups=["player"] instance=ExtResource("17_3cp5q")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.954, 1.585, -16.085)
 

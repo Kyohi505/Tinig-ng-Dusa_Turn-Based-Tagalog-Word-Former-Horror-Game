@@ -5,7 +5,7 @@ signal monster_defeated
 
 enum Action { NORMAL_ATTACK, CHARGE_ATTACK, CHARGE_WAIT, SPECIAL_ATTACK}
 
-@export var max_hp: int = 1000
+@export var max_hp: int = 800
 @export var min_damage: int = 30
 @export var max_damage: int = 60
 @export var enemy_name: String = "Enemy"
