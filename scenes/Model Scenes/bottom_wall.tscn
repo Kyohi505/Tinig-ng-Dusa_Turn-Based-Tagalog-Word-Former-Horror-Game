@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://dy6tk1tnw4fm0"]
+
+[ext_resource type="PackedScene" uid="uid://bddpy8m8ntxwg" path="res://assets/3d objects/wall/WallBottom/wall_003.glb" id="1_3i0ku"]
+
+[node name="BottomWall" instance=ExtResource("1_3i0ku")]

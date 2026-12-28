@@ -1,0 +1,11 @@
+Model Information:
+* title:	Photoscan Lowpoly Abandoned House door windows
+* source:	https://sketchfab.com/3d-models/photoscan-lowpoly-abandoned-house-door-windows-6975f70d94e94d7986a8de4bebd8b7c7
+* author:	Martin Topolski (https://sketchfab.com/martin.topolski)
+
+Model License:
+* license type:	CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)
+* requirements:	Author must be credited. No commercial use.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Photoscan Lowpoly Abandoned House door windows" (https://sketchfab.com/3d-models/photoscan-lowpoly-abandoned-house-door-windows-6975f70d94e94d7986a8de4bebd8b7c7) by Martin Topolski (https://sketchfab.com/martin.topolski) licensed under CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)

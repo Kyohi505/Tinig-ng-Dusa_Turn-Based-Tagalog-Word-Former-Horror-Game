@@ -1,0 +1,11 @@
+Model Information:
+* title:	Smart Tv
+* source:	https://sketchfab.com/3d-models/smart-tv-8f619922ac384be0a1f504d09564fcf3
+* author:	Shaurya Yadav (https://sketchfab.com/Shaurya.Yadav)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Smart Tv" (https://sketchfab.com/3d-models/smart-tv-8f619922ac384be0a1f504d09564fcf3) by Shaurya Yadav (https://sketchfab.com/Shaurya.Yadav) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

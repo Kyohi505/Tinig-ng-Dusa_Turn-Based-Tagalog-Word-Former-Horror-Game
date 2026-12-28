@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://c4pt1k31fyg6q"]
+
+[ext_resource type="PackedScene" uid="uid://c4yu4xpxbjgv4" path="res://assets/3d objects/ceiling_fluorescent_light/scene.gltf" id="1_gk7tg"]
+
+[node name="CeilingLight" instance=ExtResource("1_gk7tg")]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)

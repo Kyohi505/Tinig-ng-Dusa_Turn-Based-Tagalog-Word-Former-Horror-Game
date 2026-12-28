@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://dh4g5f44a1er7"]
+
+[ext_resource type="PackedScene" uid="uid://c57v8yx86n4hv" path="res://assets/3d objects/Windows/animated_window_systems/scene.gltf" id="1_h2bjk"]
+
+[node name="JalousieWindow" instance=ExtResource("1_h2bjk")]

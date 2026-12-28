@@ -1,0 +1,11 @@
+Model Information:
+* title:	Electric wall_fan (obj)
+* source:	https://sketchfab.com/3d-models/electric-wall-fan-obj-7cf3da8d9085413a863ae007cbbc97b0
+* author:	htut_hutt (https://sketchfab.com/htut_hutt)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Electric wall_fan (obj)" (https://sketchfab.com/3d-models/electric-wall-fan-obj-7cf3da8d9085413a863ae007cbbc97b0) by htut_hutt (https://sketchfab.com/htut_hutt) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

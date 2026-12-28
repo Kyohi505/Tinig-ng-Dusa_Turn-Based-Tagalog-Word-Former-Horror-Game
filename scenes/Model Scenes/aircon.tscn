@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://crq65dnfvqbk4"]
+
+[ext_resource type="PackedScene" uid="uid://u77yi3nst6l1" path="res://assets/3d objects/standing_ac/scene.gltf" id="1_h0ci3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h0ci3"]
+size = Vector3(1.5146484, 4.926697, 1.0303955)
+
+[node name="Aircon" instance=ExtResource("1_h0ci3")]
+
+[node name="Cube_040" parent="Sketchfab_model/01daa25c5d9c4740a884a41a3046a704_fbx/RootNode" index="0"]
+transform = Transform3D(70.71068, 70.71068, 5.338508e-06, -5.551115e-15, -7.54979e-06, 100, -70.71068, 70.71068, 5.338508e-06, 0, 0, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1"]
+transform = Transform3D(0.7334096, 0, 0.679787, 0, 1, 0, -0.679787, 0, 0.7334096, -0.21637505, -0.8941345, -0.23344305)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0"]
+shape = SubResource("BoxShape3D_h0ci3")

@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://1tp3ubpdokx1"]
+
+[ext_resource type="Texture2D" uid="uid://dogllyuttcvd0" path="res://assets/pictures/mold.jpg" id="1_tao2c"]
+
+[resource]
+albedo_texture = ExtResource("1_tao2c")
+albedo_texture_force_srgb = true
+uv2_triplanar = true

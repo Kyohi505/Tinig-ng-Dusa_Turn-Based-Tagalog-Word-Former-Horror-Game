@@ -1,0 +1,17 @@
+[gd_scene load_steps=2 format=3 uid="uid://do04t1piw2qns"]
+
+[ext_resource type="PackedScene" uid="uid://ctpsffhyy722s" path="res://assets/3d objects/smart_tv/scene.gltf" id="1_y370i"]
+
+[node name="tv" instance=ExtResource("1_y370i")]
+
+[node name="Sketchfab_model" parent="." index="0"]
+transform = Transform3D(50, 0, 0, 0, -2.1855694e-06, 50, 0, -50, -2.1855694e-06, 0, 0, 0)
+
+[node name="Tv1" parent="Sketchfab_model/Tv_fbx/RootNode" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Body" parent="Sketchfab_model/Tv_fbx/RootNode/Tv1" index="0"]
+transform = Transform3D(0.44426832, 0, 0, 0, 0.44426832, 0, 0, 0, 0.44426832, 0, 0, 0)
+
+[node name="Screen" parent="Sketchfab_model/Tv_fbx/RootNode/Tv1" index="1"]
+transform = Transform3D(0.44426832, 0, 0, 0, 0.44426832, 0, 0, 0, 0.44426832, 0, 0, 0)

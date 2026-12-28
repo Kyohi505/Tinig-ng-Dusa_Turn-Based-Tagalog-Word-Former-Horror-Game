@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://bsxb6p3rvlp0w"]
+
+[ext_resource type="Script" uid="uid://cffaxmplffbxe" path="res://scripts/warning_screen.gd" id="1_55daq"]
+[ext_resource type="Texture2D" uid="uid://dno43unuu82hq" path="res://assets/Screens/warning_screen.png" id="2_55daq"]
+
+[node name="WarningScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_55daq")
+
+[node name="Warning" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_55daq")

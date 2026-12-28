@@ -1,0 +1,656 @@
+{
+  "accessors": [
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 21903,
+      "max": [
+        -9467.2041015625,
+        -191.5945281982422,
+        684.5380249023438
+      ],
+      "min": [
+        -10005.6767578125,
+        -334.798828125,
+        -51.153228759765625
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 262836,
+      "componentType": 5126,
+      "count": 21903,
+      "max": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "min": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 21903,
+      "max": [
+        99.62834930419922,
+        99.6248550415039
+      ],
+      "min": [
+        -100.05677032470703,
+        -99.8988037109375
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "componentType": 5125,
+      "count": 79851,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 525672,
+      "componentType": 5126,
+      "count": 30,
+      "max": [
+        -9510.046875,
+        -235.9050750732422,
+        -12.7916259765625
+      ],
+      "min": [
+        -9543.10546875,
+        -243.05880737304688,
+        -18.688190460205078
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 526032,
+      "componentType": 5126,
+      "count": 30,
+      "max": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "min": [
+        0.0,
+        -0.9995248913764954,
+        -0.9999999403953552
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 319404,
+      "componentType": 5125,
+      "count": 90,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 526392,
+      "componentType": 5126,
+      "count": 293,
+      "max": [
+        -9517.19921875,
+        -209.99703979492188,
+        434.71307373046875
+      ],
+      "min": [
+        -9955.681640625,
+        -274.4412841796875,
+        -18.688190460205078
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 529908,
+      "componentType": 5126,
+      "count": 293,
+      "max": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "min": [
+        -1.0,
+        -1.0,
+        -0.9999999403953552
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 319764,
+      "componentType": 5125,
+      "count": 687,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 533424,
+      "componentType": 5126,
+      "count": 536,
+      "max": [
+        -9601.431640625,
+        -295.60345458984375,
+        594.597412109375
+      ],
+      "min": [
+        -9871.4326171875,
+        -299.6871337890625,
+        39.65673828125
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 539856,
+      "componentType": 5126,
+      "count": 536,
+      "max": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "min": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 175224,
+      "componentType": 5126,
+      "count": 536,
+      "max": [
+        7.379505157470703,
+        7.379505157470703
+      ],
+      "min": [
+        -111.5620346069336,
+        0.4243254065513611
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 322512,
+      "componentType": 5125,
+      "count": 1224,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 546288,
+      "componentType": 5126,
+      "count": 5950,
+      "max": [
+        -9510.2490234375,
+        -204.0030517578125,
+        684.537109375
+      ],
+      "min": [
+        -9962.609375,
+        -330.0893859863281,
+        33.79570007324219
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 617688,
+      "componentType": 5126,
+      "count": 5950,
+      "max": [
+        1.0,
+        1.0,
+        0.999932050704956
+      ],
+      "min": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 179512,
+      "componentType": 5126,
+      "count": 5950,
+      "max": [
+        60.66079330444336,
+        60.66079330444336
+      ],
+      "min": [
+        -35.971778869628906,
+        -35.971771240234375
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 327408,
+      "componentType": 5125,
+      "count": 20073,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 689088,
+      "componentType": 5126,
+      "count": 88,
+      "max": [
+        -9601.4326171875,
+        -296.6033935546875,
+        594.6153564453125
+      ],
+      "min": [
+        -9871.43359375,
+        -298.24713134765625,
+        34.43797302246094
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 690144,
+      "componentType": 5126,
+      "count": 88,
+      "max": [
+        0.9999999403953552,
+        1.0,
+        1.0
+      ],
+      "min": [
+        -0.9999999403953552,
+        -1.0,
+        -1.0
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 407700,
+      "componentType": 5125,
+      "count": 240,
+      "type": "SCALAR"
+    }
+  ],
+  "asset": {
+    "extras": {
+      "author": "AI_MAINZ (https://sketchfab.com/AI_MAINZ)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/npmp-window-type-1-7394ee116609468ca198ed9c1826f8de",
+      "title": "NPMP window type 1"
+    },
+    "generator": "Sketchfab-12.68.0",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 408660,
+      "name": "floatBufferViews",
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 227112,
+      "byteOffset": 408660,
+      "byteStride": 8,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 691200,
+      "byteOffset": 635772,
+      "byteStride": 12,
+      "name": "floatBufferViews",
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 1326972,
+      "uri": "scene.bin"
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/TXTR_sandstone_baseColor.png"
+    },
+    {
+      "uri": "textures/TXTR_metal_baseColor.png"
+    },
+    {
+      "uri": "textures/TXTR_brick_divisionless_baseColor.png"
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "name": "TXTR_sandstone",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.9331259695023578
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Metall_Fassade_Edelstahl",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.592157,
+          0.584314,
+          0.572549,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.90455140871053
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Farbe_wei",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.9458256145
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "TXTR_metal",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.9397531219193753
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "TXTR_brick_divisionless",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 2
+        },
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.9605628285115941
+      }
+    },
+    {
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "name": "TXTR_glass",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.980392,
+          0.980392,
+          1.0,
+          0.1
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.9159103584746285
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "__TXTR sandstone___TXTR sandstone_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "POSITION": 0,
+            "TEXCOORD_0": 2
+          },
+          "indices": 3,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "Metall, Fassade Edelstahl_Metall, Fassade Edelstahl_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 5,
+            "POSITION": 4
+          },
+          "indices": 6,
+          "material": 1,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "Farbe, wei��_Farbe, wei��_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 8,
+            "POSITION": 7
+          },
+          "indices": 9,
+          "material": 2,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "__TXTR metal___TXTR metal_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 11,
+            "POSITION": 10,
+            "TEXCOORD_0": 12
+          },
+          "indices": 13,
+          "material": 3,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "__TXTR brick divisionless___TXTR brick divisionless_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 15,
+            "POSITION": 14,
+            "TEXCOORD_0": 16
+          },
+          "indices": 17,
+          "material": 4,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "__TXTR glass___TXTR glass_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 19,
+            "POSITION": 18
+          },
+          "indices": 20,
+          "material": 5,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "children": [
+        1
+      ],
+      "matrix": [
+        0.36641009563641447,
+        8.551112298500108e-19,
+        -0.003851078616112835,
+        0.0,
+        0.003851078616112835,
+        -8.135938492613059e-17,
+        0.36641009563641447,
+        0.0,
+        0.0,
+        -0.3664303421974182,
+        -8.136388056576976e-17,
+        0.0,
+        7140.9814453125,
+        -1690.8665771484357,
+        -8568.5,
+        1.0
+      ],
+      "name": "Sketchfab_model"
+    },
+    {
+      "children": [
+        2
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "d4a5053c5eee4ce2b00e089e6502ceb7.fbx"
+    },
+    {
+      "children": [
+        3,
+        5,
+        7,
+        9,
+        11,
+        13
+      ],
+      "name": "RootNode"
+    },
+    {
+      "children": [
+        4
+      ],
+      "name": "__TXTR sandstone"
+    },
+    {
+      "mesh": 0,
+      "name": "__TXTR sandstone___TXTR sandstone_0"
+    },
+    {
+      "children": [
+        6
+      ],
+      "name": "Metall, Fassade Edelstahl"
+    },
+    {
+      "mesh": 1,
+      "name": "Metall, Fassade Edelstahl_Metall, Fassade Edelstahl_0"
+    },
+    {
+      "children": [
+        8
+      ],
+      "name": "Farbe, wei��"
+    },
+    {
+      "mesh": 2,
+      "name": "Farbe, wei��_Farbe, wei��_0"
+    },
+    {
+      "children": [
+        10
+      ],
+      "name": "__TXTR metal"
+    },
+    {
+      "mesh": 3,
+      "name": "__TXTR metal___TXTR metal_0"
+    },
+    {
+      "children": [
+        12
+      ],
+      "name": "__TXTR brick divisionless"
+    },
+    {
+      "mesh": 4,
+      "name": "__TXTR brick divisionless___TXTR brick divisionless_0"
+    },
+    {
+      "children": [
+        14
+      ],
+      "name": "__TXTR glass"
+    },
+    {
+      "mesh": 5,
+      "name": "__TXTR glass___TXTR glass_0"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Sketchfab_Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    }
+  ]
+}

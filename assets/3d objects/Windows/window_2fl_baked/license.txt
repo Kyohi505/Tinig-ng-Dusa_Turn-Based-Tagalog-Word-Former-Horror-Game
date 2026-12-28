@@ -1,0 +1,11 @@
+Model Information:
+* title:	Window 2fl Baked
+* source:	https://sketchfab.com/3d-models/window-2fl-baked-c4073bf56057484a9b71fd79cfb9dc2e
+* author:	oksana_grym (https://sketchfab.com/oksana_grym)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Window 2fl Baked" (https://sketchfab.com/3d-models/window-2fl-baked-c4073bf56057484a9b71fd79cfb9dc2e) by oksana_grym (https://sketchfab.com/oksana_grym) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

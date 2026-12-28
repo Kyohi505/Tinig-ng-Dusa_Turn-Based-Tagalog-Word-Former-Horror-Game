@@ -1,0 +1,41 @@
+[gd_scene load_steps=5 format=3 uid="uid://cukfi0l4u3ojj"]
+
+[ext_resource type="Script" uid="uid://2fielxkuqqf1" path="res://scripts/end_demo.gd" id="1_f12m2"]
+[ext_resource type="Texture2D" uid="uid://bjlkwt1v44n70" path="res://assets/Screens/enddemo.png" id="1_ynvsj"]
+[ext_resource type="AudioStream" uid="uid://dv0rpcv62ofml" path="res://assets/sounds/music/My Happy Song.mp3" id="2_eumcd"]
+[ext_resource type="FontFile" uid="uid://drw2vpejwn632" path="res://assets/font/antiquity-print.ttf" id="4_f33ir"]
+
+[node name="EndDemo" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_f12m2")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_ynvsj")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_eumcd")
+volume_db = -20.0
+autoplay = true
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 290.0
+offset_top = 272.0
+offset_right = 358.0
+offset_bottom = 315.0
+theme_override_fonts/font = ExtResource("4_f33ir")
+theme_override_font_sizes/font_size = 23
+text = "Exit"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

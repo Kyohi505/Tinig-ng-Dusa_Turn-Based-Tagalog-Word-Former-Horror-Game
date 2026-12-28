@@ -1,0 +1,20 @@
+[gd_scene load_steps=5 format=3 uid="uid://vgbqmso4g7p0"]
+
+[ext_resource type="Script" uid="uid://dkuwgjlwoaxly" path="res://scripts/Monster Scripts/aswang.gd" id="1_h3wen"]
+[ext_resource type="Script" uid="uid://c3c1idt4p662n" path="res://scripts/enemy_hit_area.gd" id="2_j00tr"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_h3wen"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h3wen"]
+
+[node name="Aswang" type="Node3D"]
+script = ExtResource("1_h3wen")
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="."]
+sprite_frames = SubResource("SpriteFrames_h3wen")
+
+[node name="EnemyHitArea" type="Area3D" parent="."]
+script = ExtResource("2_j00tr")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="EnemyHitArea"]
+shape = SubResource("BoxShape3D_h3wen")

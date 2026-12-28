@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://cxafe3gagtp56"]
+
+[ext_resource type="PackedScene" uid="uid://jlmuhxkmxlsl" path="res://assets/3d objects/wall/WallTop/wall_001.glb" id="1_dlpfv"]
+
+[node name="WallTop" instance=ExtResource("1_dlpfv")]

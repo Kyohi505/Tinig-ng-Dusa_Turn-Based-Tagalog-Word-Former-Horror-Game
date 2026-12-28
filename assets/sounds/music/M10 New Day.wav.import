@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bxcdcy8kghw7v"
+path="res://.godot/imported/M10 New Day.wav-ee06951789a7156f5436d31ba8122cce.sample"
+
+[deps]
+
+source_file="res://assets/sounds/music/M10 New Day.wav"
+dest_files=["res://.godot/imported/M10 New Day.wav-ee06951789a7156f5436d31ba8122cce.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

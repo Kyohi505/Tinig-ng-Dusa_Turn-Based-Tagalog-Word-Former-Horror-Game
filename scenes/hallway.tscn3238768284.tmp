@@ -1,0 +1,1758 @@
+[gd_scene load_steps=36 format=3 uid="uid://djyxbff7me5ax"]
+
+[ext_resource type="Script" uid="uid://cvhjy7uc1rry0" path="res://scripts/current_area.gd" id="1_frgbo"]
+[ext_resource type="Texture2D" uid="uid://b60prkepsu6qj" path="res://assets/3d objects/Floor/textures/Material_metallicRoughness.png" id="2_172kp"]
+[ext_resource type="Texture2D" uid="uid://8gmtsokq55o0" path="res://assets/3d objects/Floor/textures/Material_normal.png" id="3_bje8i"]
+[ext_resource type="Material" uid="uid://b12w8gvpy3je8" path="res://assets/3d objects/wall/wall_mat.tres" id="4_xyikb"]
+[ext_resource type="PackedScene" uid="uid://dy6tk1tnw4fm0" path="res://scenes/Model Scenes/bottom_wall.tscn" id="5_frgbo"]
+[ext_resource type="PackedScene" uid="uid://bq1l7cbdvah4l" path="res://scenes/Model Scenes/door_model.tscn" id="6_fxf57"]
+[ext_resource type="PackedScene" uid="uid://do04t1piw2qns" path="res://scenes/Model Scenes/tv.tscn" id="9_kl7cc"]
+[ext_resource type="PackedScene" uid="uid://c4pt1k31fyg6q" path="res://scenes/Model Scenes/ceiling_light.tscn" id="11_lyhqc"]
+[ext_resource type="PackedScene" uid="uid://brjhuj0yo53iv" path="res://scenes/Model Scenes/whiteboard.tscn" id="12_84wcw"]
+[ext_resource type="PackedScene" uid="uid://dkgrowkj5aluy" path="res://scenes/Model Scenes/diamond_window.tscn" id="13_nmws0"]
+[ext_resource type="AudioStream" uid="uid://46dgaoafwvgm" path="res://assets/sounds/music/Scott Arc - Arc I (No Narration) - 05 Caves and tunnels.mp3" id="14_keade"]
+[ext_resource type="PackedScene" uid="uid://crhb78xpn0vto" path="res://scenes/Model Scenes/big_window.tscn" id="14_x4bkm"]
+[ext_resource type="PackedScene" uid="uid://cpmcedeygv0ly" path="res://assets/3d objects/trash_bins/scene.gltf" id="15_gvesl"]
+[ext_resource type="PackedScene" uid="uid://dh4g5f44a1er7" path="res://scenes/Model Scenes/jalousie_window.tscn" id="16_gmxc1"]
+[ext_resource type="PackedScene" uid="uid://ieweh0k5s80x" path="res://assets/3d objects/electric_wall_fan_obj/scene.gltf" id="16_yar4q"]
+[ext_resource type="PackedScene" uid="uid://dhiareygrgpk0" path="res://scenes/player.tscn" id="17_3cp5q"]
+[ext_resource type="PackedScene" uid="uid://dj2nci2ppvgv3" path="res://assets/3d objects/wooden_staircase/scene.gltf" id="17_y7q4l"]
+[ext_resource type="Texture2D" uid="uid://curahmwn5nthu" path="res://assets/3d objects/wall/WallTop/wall_001_wall3t_normal.png" id="18_xgli8"]
+[ext_resource type="PackedScene" uid="uid://k6mdqhruww2q" path="res://scenes/Model Scenes/stairs.tscn" id="19_172kp"]
+[ext_resource type="PackedScene" uid="uid://11f1bjusexf6" path="res://scenes/Model Scenes/fence.tscn" id="20_bje8i"]
+[ext_resource type="PackedScene" uid="uid://c7r0ppyobq8hu" path="res://scenes/Model Scenes/arm_chair.tscn" id="21_xyikb"]
+[ext_resource type="PackedScene" uid="uid://crs522qk6ignl" path="res://scenes/Monster Scenes/slimey_monster.tscn" id="22_frgbo"]
+
+[sub_resource type="Gradient" id="Gradient_wv2sw"]
+offsets = PackedFloat32Array(0, 0.5945946, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0.5675676, 0.5675676, 0.5675676, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_ccryp"]
+gradient = SubResource("Gradient_wv2sw")
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_xyikb"]
+
+[sub_resource type="Sky" id="Sky_frgbo"]
+sky_material = SubResource("ProceduralSkyMaterial_xyikb")
+
+[sub_resource type="Environment" id="Environment_q5be6"]
+background_mode = 2
+background_energy_multiplier = 0.2
+sky = SubResource("Sky_frgbo")
+ambient_light_source = 2
+ambient_light_color = Color(0.038397167, 0.038397167, 0.03839716, 1)
+tonemap_mode = 4
+tonemap_white = 16.0
+glow_enabled = true
+fog_enabled = true
+fog_light_color = Color(0.25034466, 0.27473047, 0.3126737, 1)
+fog_density = 0.021
+adjustment_enabled = true
+adjustment_brightness = 2.02
+adjustment_color_correction = SubResource("GradientTexture1D_ccryp")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_gehpt"]
+load_path = "res://.godot/imported/Material_normal.png-899ab21cab2e50d73fc32a44a03bb419.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iejyp"]
+albedo_texture = SubResource("CompressedTexture2D_gehpt")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4u6sw"]
+metallic = 1.0
+metallic_texture = ExtResource("2_172kp")
+roughness_texture = ExtResource("3_bje8i")
+uv1_scale = Vector3(0.15, 0.15, 0.15)
+uv1_triplanar = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gvesl"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_keade"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y7q4l"]
+size = Vector3(2.0942993, 0.9219971, 2.1802368)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_172kp"]
+albedo_color = Color(0.32172796, 0.32172796, 0.32172796, 1)
+roughness_texture = ExtResource("18_xgli8")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bje8i"]
+albedo_color = Color(0, 0, 0, 1)
+
+[node name="Hallway" type="Node3D"]
+script = ExtResource("1_frgbo")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_q5be6")
+
+[node name="Classroom" type="CSGCombiner3D" parent="."]
+use_collision = true
+
+[node name="Wall" type="CSGBox3D" parent="Classroom"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.487074, 5.184781, -3.4932375)
+size = Vector3(1, 9.859558, 19.336681)
+material = ExtResource("4_xyikb")
+
+[node name="Wall2" type="CSGBox3D" parent="Classroom"]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -12.406233, 2.7409792, -13.802339)
+material_override = SubResource("StandardMaterial3D_iejyp")
+size = Vector3(1, 14.735443, 69.45854)
+material = ExtResource("4_xyikb")
+
+[node name="Wall5" type="CSGBox3D" parent="Classroom"]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.38953, -0.41533947, -22.908485)
+material_override = SubResource("StandardMaterial3D_iejyp")
+size = Vector3(1, 19.514694, 114.01884)
+material = ExtResource("4_xyikb")
+
+[node name="Wall3" type="CSGBox3D" parent="Classroom"]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 8.35131, 5.1795373, -2.5993137)
+size = Vector3(1, 9.9314575, 21.805948)
+material = ExtResource("4_xyikb")
+
+[node name="Wall4" type="CSGBox3D" parent="Classroom"]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 1.7473669, 5.1476717, 8.095598)
+size = Vector3(1, 9.785339, 17.074299)
+material = ExtResource("4_xyikb")
+
+[node name="Wall6" type="CSGBox3D" parent="Classroom"]
+transform = Transform3D(-1, 0, 8.742277e-08, 0, 1, 0, -8.742277e-08, 0, -1, 23.178068, 4.5724373, -49.49392)
+size = Vector3(1, 32.349876, 53.44997)
+material = ExtResource("4_xyikb")
+
+[node name="Wall7" type="CSGBox3D" parent="Classroom"]
+transform = Transform3D(-1, 0, 8.742277e-08, 0, 1, 0, -8.742277e-08, 0, -1, 23.178064, -8.975062, -21.865925)
+size = Vector3(1, 15.228119, 23.533731)
+material = ExtResource("4_xyikb")
+
+[node name="Window" type="CSGBox3D" parent="Classroom"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7859967, 4.069214, -13.46185)
+operation = 2
+size = Vector3(7.0110207, 2.5850468, 2.1572266)
+
+[node name="Window2" type="CSGBox3D" parent="Classroom"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.8814836, 4.613, -13.461502)
+operation = 2
+size = Vector3(1.8588905, 1.4416933, 2.1572266)
+
+[node name="Door1" parent="Classroom" instance=ExtResource("6_fxf57")]
+transform = Transform3D(0.39999998, 8.860986e-10, -1.1233681e-11, -8.8609875e-10, 0.39987153, -0.010135788, -1.1230128e-11, 0.010135788, 0.39987153, -2.9077117, 0.6087558, -14.450044)
+
+[node name="DoorArea" parent="Classroom/Door1" index="1"]
+target_scene_path = "res://scenes/scary_classroom.tscn"
+spawn_marker_in_target = "DoorToClassroom"
+is_locked = false
+
+[node name="DoorToHallway" type="Marker3D" parent="Classroom/Door1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.585, -4.256)
+
+[node name="BackWindowSphere" type="CSGSphere3D" parent="Classroom"]
+transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, 4.7023354, 4.811101, 7.9883375)
+operation = 2
+radius = 2.0801396
+rings = 10
+
+[node name="BackWindow" type="CSGBox3D" parent="Classroom"]
+transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, 4.7023354, 3.3814707, 8.139618)
+operation = 2
+size = Vector3(3.9609375, 4.025276, 1.6602783)
+
+[node name="BackWindowSphere2" type="CSGSphere3D" parent="Classroom"]
+transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, -0.012370586, 5.1932745, 7.988)
+operation = 2
+radius = 1.5865371
+rings = 10
+
+[node name="BackWindow2" type="CSGBox3D" parent="Classroom"]
+transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, 0.011699438, 3.44659, 8.139618)
+operation = 2
+size = Vector3(2.75, 4.245243, 1.6602783)
+
+[node name="Models" type="Node3D" parent="Classroom"]
+
+[node name="Tv" parent="Classroom/Models" instance=ExtResource("9_kl7cc")]
+transform = Transform3D(-4.3689777e-08, 0.031445652, -0.9995056, 1.3745325e-09, 0.9995056, 0.031445652, 1, 6.9388745e-18, -4.371139e-08, -5.8643475, 5.24984, -2.838832)
+
+[node name="CeilingLights" type="Node3D" parent="Classroom/Models"]
+
+[node name="CeilingLight" parent="Classroom/Models/CeilingLights" instance=ExtResource("11_lyhqc")]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -1.4995705, 7.6220055, 1.5087535)
+
+[node name="CeilingLight2" parent="Classroom/Models/CeilingLights" instance=ExtResource("11_lyhqc")]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 3.6531553, 7.6220055, 1.5087535)
+
+[node name="CeilingLight3" parent="Classroom/Models/CeilingLights" instance=ExtResource("11_lyhqc")]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -1.500214, 7.634813, -7.983664)
+
+[node name="CeilingLight4" parent="Classroom/Models/CeilingLights" instance=ExtResource("11_lyhqc")]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 3.6531553, 7.6220055, -7.9881024)
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="Classroom/Models/CeilingLights/CeilingLight4"]
+transform = Transform3D(20, 0, 0, 0, 20, 0, 0, 0, 20, -59.44556, -36.01937, 0)
+light_color = Color(1, 0, 0, 1)
+shadow_enabled = true
+omni_range = 11.78418
+
+[node name="WhiteBoards" type="Node3D" parent="Classroom/Models"]
+
+[node name="Whiteboard" parent="Classroom/Models/WhiteBoards" instance=ExtResource("12_84wcw")]
+transform = Transform3D(-1.7484555e-07, 0, 4, 0, 4, 0, -4, 0, -1.7484555e-07, -5.9649534, 1.2945373, -0.24347329)
+
+[node name="Whiteboard2" parent="Classroom/Models/WhiteBoards" instance=ExtResource("12_84wcw")]
+transform = Transform3D(-1.7484555e-07, 0, 4, 0, 4, 0, -4, 0, -1.7484555e-07, -5.9649534, 1.2945373, -5.662325)
+
+[node name="DiamondWindow" parent="Classroom/Models" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -3.8236449, 4.7387156, -14.334009)
+
+[node name="DiamondWindow2" parent="Classroom/Models" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -1.7935711, 4.7387156, -14.334353)
+
+[node name="DiamondWindow3" parent="Classroom/Models" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -0.070347905, 4.7387156, -14.334353)
+
+[node name="DiamondWindow4" parent="Classroom/Models" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, 1.6494571, 4.7387156, -14.334353)
+
+[node name="DiamondWindow5" parent="Classroom/Models" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, 3.430317, 4.7387156, -14.334353)
+
+[node name="Door2" parent="Classroom/Models" instance=ExtResource("6_fxf57")]
+transform = Transform3D(-0.4, 0, 3.4969112e-08, 0, 0.4, 0, -3.4969112e-08, 0, -0.4, -2.9077117, 0.6087558, 7.663071)
+
+[node name="BigWindow" parent="Classroom/Models" instance=ExtResource("14_x4bkm")]
+transform = Transform3D(9.539903e-09, 0, 0.8, 0, 0.8, 0, -0.8, 0, 9.539903e-09, 0.08453727, 3.3291361, 7.7284365)
+
+[node name="BigWindow2" parent="Classroom/Models" instance=ExtResource("14_x4bkm")]
+transform = Transform3D(-5.2453668e-08, 0, 1.2, 0, 1.2, 0, -1.2, 0, -5.2453668e-08, 4.845771, 2.0622277, 8.014051)
+
+[node name="JalousieWindow" parent="Classroom" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -0.6642235, 1.8509068, -14.108831)
+
+[node name="JalousieWindow2" parent="Classroom" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 1.1002412, 1.8509068, -14.108831)
+
+[node name="JalousieWindow3" parent="Classroom" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 2.8506312, 1.8509068, -14.108831)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="Classroom/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.18588948, 0.98257065, 0, -0.98257065, -0.18588948, 0, 0, 0)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="Classroom/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.085434265, 0.99634373, 0, -0.99634373, -0.085434265, 0, 0, 0)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="Classroom/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.09951077, 0.9950364, 0, -0.9950364, 0.09951077, 0, 0, 0)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="Classroom/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.007644503, 0.99997073, 0, -0.99997073, -0.007644503, 0, 0, 0)
+
+[node name="Jalousie_wide_fin4_glass_0" parent="Classroom/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin4" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.021553107, 0.9997677, 0, -0.9997677, -0.021553107, 0, 0, 0)
+
+[node name="JalousieWindow4" parent="Classroom" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 4.629939, 1.8509068, -14.108831)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="Classroom/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.7707468, 0.63714147, 0, -0.63714147, 0.7707468, 0, 0, 0)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="Classroom/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.84203833, 0.5394176, 0, -0.5394176, 0.84203833, 0, 0, 0)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="Classroom/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.86610395, 0.49986395, 0, -0.49986395, 0.86610395, 0, 0, 0)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="Classroom/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.7854466, 0.61892945, 0, -0.61892945, 0.7854466, 0, 0, 0)
+
+[node name="Jalousie_wide_fin4" parent="Classroom/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="5"]
+transform = Transform3D(99.99999, 0, 0, 0, -73.33147, 67.98893, 0, -67.98893, -73.33147, -20.210846, 212.36118, 0.32226563)
+
+[node name="Floor" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33.678505, 0.025, -4.1973076)
+use_collision = true
+size = Vector3(109.56662, 1, 37.986168)
+material = SubResource("StandardMaterial3D_4u6sw")
+
+[node name="Floor2" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.47883, -6.6643076, -26.033026)
+use_collision = true
+size = Vector3(48.079315, 1, 28.68457)
+material = SubResource("StandardMaterial3D_4u6sw")
+
+[node name="Ceiling" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.575897, 8.076724, -37.12269)
+size = Vector3(159.18532, 1, 97.94707)
+material = ExtResource("4_xyikb")
+
+[node name="Ceiling2" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.593628, 22.656984, -55.50313)
+size = Vector3(47.976074, 1, 49.21835)
+material = ExtResource("4_xyikb")
+
+[node name="outsidewall" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -46.5682, 5.184781, -4.450613)
+size = Vector3(1, 9.859558, 19.336681)
+material = ExtResource("4_xyikb")
+
+[node name="outsidewall2" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -57.37072, 5.184781, -0.006524086)
+size = Vector3(1, 9.859558, 28.22486)
+material = ExtResource("4_xyikb")
+
+[node name="outsidewall4" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -88.22403, 5.184781, -18.422)
+size = Vector3(1, 9.859558, 14.748047)
+material = SubResource("StandardMaterial3D_gvesl")
+
+[node name="outsidewall3" type="CSGBox3D" parent="."]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -73.99242, 5.184781, -13.606894)
+size = Vector3(1, 9.859558, 32.94422)
+material = ExtResource("4_xyikb")
+
+[node name="BottomWalls" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.1563053, 0, -12.735958)
+
+[node name="BottomWall" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 2.3172734, 0.6759994, -1.5392456)
+
+[node name="BottomWall126" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 3.9509223, 0.6759994, -1.5392456)
+
+[node name="BottomWall127" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 5.761245, 0.6759994, -1.5392456)
+
+[node name="BottomWall128" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 7.61098, 0.6759994, -1.5392456)
+
+[node name="BottomWall129" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 9.406925, 0.6759994, -1.5392456)
+
+[node name="BottomWall130" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 11.3853, 0.6759994, -1.5392456)
+
+[node name="BottomWall131" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 13.212137, 0.6759994, -1.5392456)
+
+[node name="BottomWall139" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 14.207153, 0.6759994, -1.5392456)
+
+[node name="BottomWall2" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 0.33926606, 0.6759994, -1.5392456)
+
+[node name="BottomWall3" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -1.6160889, 0.6759994, -1.5392456)
+
+[node name="BottomWall4" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -3.5599468, 0.6759994, -1.5392456)
+
+[node name="BottomWall5" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -4.451072, 0.6759994, -1.5392456)
+
+[node name="BottomWall6" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -6.395546, 0.6759994, -1.5392452)
+
+[node name="BottomWall7" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -8.366159, 0.6759994, -1.5392452)
+
+[node name="BottomWall8" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -10.321515, 0.6759994, -1.5392452)
+
+[node name="BottomWall9" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -12.265373, 0.6759994, -1.5392452)
+
+[node name="BottomWall10" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -13.088875, 0.6759994, -1.5392452)
+
+[node name="BottomWall11" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -14.9087515, 0.6759994, -1.5392451)
+
+[node name="BottomWall12" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -16.886759, 0.6759994, -1.5392451)
+
+[node name="BottomWall13" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -18.842113, 0.6759994, -1.5392451)
+
+[node name="BottomWall14" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -20.78597, 0.6759994, -1.5392451)
+
+[node name="BottomWall15" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -21.609472, 0.6759994, -1.5392451)
+
+[node name="BottomWall16" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -23.614178, 0.6759994, -1.5392448)
+
+[node name="BottomWall17" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -25.592184, 0.6759994, -1.5392448)
+
+[node name="BottomWall18" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -27.547539, 0.6759994, -1.5392448)
+
+[node name="BottomWall19" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -29.491398, 0.6759994, -1.5392448)
+
+[node name="BottomWall20" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -30.3149, 0.6759994, -1.5392448)
+
+[node name="BottomWall21" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -32.18411, 0.6759994, -1.5392447)
+
+[node name="BottomWall22" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -34.003986, 0.6759994, -1.5392445)
+
+[node name="BottomWall23" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -35.98199, 0.6759994, -1.5392445)
+
+[node name="BottomWall24" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -37.937347, 0.6759994, -1.5392445)
+
+[node name="BottomWall25" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -39.881207, 0.6759994, -1.5392445)
+
+[node name="BottomWall26" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -40.70471, 0.6759994, -1.5392445)
+
+[node name="BottomWall27" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -42.70941, 0.6759994, -1.5392442)
+
+[node name="BottomWall28" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -44.68742, 0.6759994, -1.5392442)
+
+[node name="BottomWall29" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -46.642773, 0.6759994, -1.5392442)
+
+[node name="BottomWall30" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -48.58663, 0.6759994, -1.5392442)
+
+[node name="BottomWall31" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -49.410133, 0.6759994, -1.5392442)
+
+[node name="BottomWall32" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -51.33119, 0.6759994, -1.5392439)
+
+[node name="BottomWall33" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -53.309196, 0.6759994, -1.5392439)
+
+[node name="BottomWall34" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -65.00297, 0.6759994, -1.3691388)
+
+[node name="BottomWall35" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -66.94682, 0.6759994, -1.3691388)
+
+[node name="BottomWall36" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -67.770325, 0.6759994, -1.3691388)
+
+[node name="BottomWall37" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -69.77503, 0.6759994, -1.3691385)
+
+[node name="BottomWall38" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -71.75304, 0.6759994, -1.3691385)
+
+[node name="BottomWall39" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -73.70839, 0.6759994, -1.3691385)
+
+[node name="BottomWall40" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -75.65225, 0.6759994, -1.3691385)
+
+[node name="BottomWall41" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -76.47575, 0.6759994, -1.3691385)
+
+[node name="BottomWall42" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -78.39681, 0.6759994, -1.3691382)
+
+[node name="BottomWall43" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -80.37482, 0.6759994, -1.3691382)
+
+[node name="BottomWall44" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -82.03867, 0.6759994, -1.3691384)
+
+[node name="BottomWall45" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -83.98253, 0.6759994, -1.3691384)
+
+[node name="BottomWall46" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -84.80603, 0.6759994, -1.3691384)
+
+[node name="BottomWall47" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -86.81074, 0.6759994, -1.369138)
+
+[node name="BottomWall48" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -88.78874, 0.6759994, -1.369138)
+
+[node name="BottomWall49" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -90.744095, 0.6759994, -1.369138)
+
+[node name="BottomWall50" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -92.68796, 0.6759994, -1.369138)
+
+[node name="BottomWall51" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -93.51146, 0.6759994, -1.369138)
+
+[node name="BottomWall52" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -95.43252, 0.6759994, -1.3691378)
+
+[node name="BottomWall65" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 2.3172734, 0.6759994, -9.693699)
+
+[node name="BottomWall132" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 4.168767, 0.6759994, -9.693699)
+
+[node name="BottomWall133" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 6.113859, 0.6759994, -9.693699)
+
+[node name="BottomWall134" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 7.8152475, 0.6759994, -9.693699)
+
+[node name="BottomWall135" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 9.127461, 0.6759994, -9.693699)
+
+[node name="BottomWall136" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 11.012668, 0.6759994, -9.693699)
+
+[node name="BottomWall137" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 12.928548, 0.6759994, -9.693699)
+
+[node name="BottomWall138" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 14.503406, 0.6759994, -9.693699)
+
+[node name="BottomWall66" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, 0.33926582, 0.6759994, -9.693699)
+
+[node name="BottomWall67" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -1.6160891, 0.6759994, -9.693699)
+
+[node name="BottomWall68" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -3.5599468, 0.6759994, -9.693699)
+
+[node name="BottomWall69" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -4.451072, 0.6759994, -9.693699)
+
+[node name="BottomWall70" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -6.395546, 0.6759994, -9.693699)
+
+[node name="BottomWall71" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -8.366159, 0.6759994, -9.693699)
+
+[node name="BottomWall72" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -10.321515, 0.6759994, -9.693699)
+
+[node name="BottomWall73" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -12.265373, 0.6759994, -9.693699)
+
+[node name="BottomWall74" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -13.088875, 0.6759994, -9.693699)
+
+[node name="BottomWall75" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -14.9087515, 0.6759994, -9.693699)
+
+[node name="BottomWall76" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -16.886759, 0.6759994, -9.693699)
+
+[node name="BottomWall77" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -18.842113, 0.6759994, -9.693699)
+
+[node name="BottomWall78" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -20.78597, 0.6759994, -9.693699)
+
+[node name="BottomWall79" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -21.609472, 0.6759994, -9.693699)
+
+[node name="BottomWall80" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -23.614178, 0.6759994, -9.693698)
+
+[node name="BottomWall81" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -25.592184, 0.6759994, -9.693698)
+
+[node name="BottomWall82" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -27.547539, 0.6759994, -9.693698)
+
+[node name="BottomWall83" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -29.491398, 0.6759994, -9.693698)
+
+[node name="BottomWall84" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -30.3149, 0.6759994, -9.693698)
+
+[node name="BottomWall85" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -32.18411, 0.6759994, -9.693698)
+
+[node name="BottomWall86" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -34.003986, 0.6759994, -9.693698)
+
+[node name="BottomWall87" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -35.98199, 0.6759994, -9.693698)
+
+[node name="BottomWall88" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -37.937347, 0.6759994, -9.693698)
+
+[node name="BottomWall89" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -39.881207, 0.6759994, -9.693698)
+
+[node name="BottomWall90" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -40.70471, 0.6759994, -9.693698)
+
+[node name="BottomWall91" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -42.70941, 0.6759994, -9.693697)
+
+[node name="BottomWall92" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -44.68742, 0.6759994, -9.693697)
+
+[node name="BottomWall93" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -46.642773, 0.6759994, -9.693697)
+
+[node name="BottomWall94" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -48.58663, 0.6759994, -9.693697)
+
+[node name="BottomWall95" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -49.410133, 0.6759994, -9.693697)
+
+[node name="BottomWall96" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -51.33119, 0.6759994, -9.693697)
+
+[node name="BottomWall97" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -53.309196, 0.6759994, -9.693697)
+
+[node name="BottomWall117" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -55.23083, 0.6759994, -9.693697)
+
+[node name="BottomWall118" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -57.11295, 0.6759994, -9.693697)
+
+[node name="BottomWall119" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -59.057526, 0.6759994, -9.693697)
+
+[node name="BottomWall120" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -60.781437, 0.6759994, -9.693697)
+
+[node name="BottomWall121" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -61.89069, 0.6759994, -9.693697)
+
+[node name="BottomWall122" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -63.37492, 0.6759994, -9.693697)
+
+[node name="BottomWall123" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -65.239044, 0.6759994, -9.693697)
+
+[node name="BottomWall99" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -66.94682, 0.6759994, -9.689291)
+
+[node name="BottomWall100" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -67.770325, 0.6759994, -9.689291)
+
+[node name="BottomWall101" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -69.77503, 0.6759994, -9.689291)
+
+[node name="BottomWall102" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -71.75304, 0.6759994, -9.689291)
+
+[node name="BottomWall103" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -73.70839, 0.6759994, -9.689291)
+
+[node name="BottomWall104" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -75.65225, 0.6759994, -9.689291)
+
+[node name="BottomWall105" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -76.47575, 0.6759994, -9.689291)
+
+[node name="BottomWall106" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -78.39681, 0.6759994, -9.689291)
+
+[node name="BottomWall107" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -80.37482, 0.6759994, -9.689291)
+
+[node name="BottomWall108" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -82.03867, 0.6759994, -9.689291)
+
+[node name="BottomWall109" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -83.98253, 0.6759994, -9.689291)
+
+[node name="BottomWall110" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -84.80603, 0.6759994, -9.689291)
+
+[node name="BottomWall111" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -86.81074, 0.6759994, -9.68929)
+
+[node name="BottomWall112" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -88.78874, 0.6759994, -9.68929)
+
+[node name="BottomWall113" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -90.744095, 0.6759994, -9.68929)
+
+[node name="BottomWall114" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -92.68796, 0.6759994, -9.68929)
+
+[node name="BottomWall115" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -93.51146, 0.6759994, -9.68929)
+
+[node name="BottomWall116" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(-1, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, -1, -95.43252, 0.6759994, -9.68929)
+
+[node name="BottomWall53" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, -64.045456, 0.6759994, -0.39759636)
+
+[node name="BottomWall54" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, -64.045456, 0.6759994, 1.5223312)
+
+[node name="BottomWall55" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, -64.045456, 0.6759994, 3.4184294)
+
+[node name="BottomWall56" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, -64.045456, 0.6759994, 5.333773)
+
+[node name="BottomWall57" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, -64.045456, 0.6759994, 7.2537007)
+
+[node name="BottomWall58" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, -64.045456, 0.6759994, 9.149799)
+
+[node name="BottomWall59" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, -64.045456, 0.6759994, 10.964481)
+
+[node name="BottomWall60" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, -64.045456, 0.6759994, 12.884409)
+
+[node name="BottomWall61" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, -64.045456, 0.6759994, 14.780507)
+
+[node name="BottomWall98" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, -64.045456, 0.6759994, 16.659164)
+
+[node name="BottomWall124" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, -64.045456, 0.6759994, 18.266493)
+
+[node name="BottomWall125" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, -64.045456, 0.6759994, 20.070665)
+
+[node name="BottomWall62" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, -54.297558, 0.6759994, -0.58107376)
+
+[node name="BottomWall63" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, -54.297558, 0.6759994, 1.3388538)
+
+[node name="BottomWall64" parent="BottomWalls" instance=ExtResource("5_frgbo")]
+transform = Transform3D(1.3909066e-08, 0, 1, 0, 1, 0, -1, 0, 1.3909066e-08, -54.297558, 0.6759994, 3.234952)
+
+[node name="WindowRooms" type="Node3D" parent="."]
+
+[node name="DiamondWindow" parent="WindowRooms" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -21.638882, 4.7387166, -14.573852)
+
+[node name="DiamondWindow2" parent="WindowRooms" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -19.608809, 4.7387166, -14.595803)
+
+[node name="DiamondWindow3" parent="WindowRooms" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -17.885586, 4.7387166, -14.574196)
+
+[node name="DiamondWindow4" parent="WindowRooms" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -16.16578, 4.7387166, -14.574196)
+
+[node name="DiamondWindow5" parent="WindowRooms" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -14.38492, 4.7387166, -14.574196)
+
+[node name="JalousieWindow" parent="WindowRooms" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -18.441292, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol" parent="WindowRooms/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="0"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 120.36118, -5.534347)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="WindowRooms/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.008453629, 1.110223e-16)
+
+[node name="Jalousie_wide_frame" parent="WindowRooms/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="1"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -16.28189, 228.93402, -3.1503792)
+
+[node name="Jalousie_wide_fin1" parent="WindowRooms/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="2"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 143.36119, -5.534347)
+
+[node name="Jalousie_wide_fin2" parent="WindowRooms/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="3"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 166.36119, -5.534347)
+
+[node name="Jalousie_wide_fin3" parent="WindowRooms/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="4"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 189.36119, -5.534347)
+
+[node name="Jalousie_wide_fin4" parent="WindowRooms/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="5"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 212.36119, -5.534347)
+
+[node name="Jalousie_wide_fin5" parent="WindowRooms/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="6"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 235.36119, -5.534347)
+
+[node name="JalousieWindow2" parent="WindowRooms" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -16.67683, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="WindowRooms/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.75705206, -0.6533545, 0, 0.6533545, 0.75705206, 0, 0, 0)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="WindowRooms/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.8046866, -0.5936998, 0, 0.5936998, 0.8046866, 0, 0, 0)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="WindowRooms/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.58916813, -0.80801046, 0, 0.80801046, 0.58916813, 0, 0, 0)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="WindowRooms/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.74710244, -0.664709, 0, 0.664709, 0.74710244, 0, 0, 0)
+
+[node name="Jalousie_wide_fin4_glass_0" parent="WindowRooms/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin4" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.7648989, -0.6441503, 0, 0.6441503, 0.7648989, 0, 0, 0)
+
+[node name="JalousieWindow3" parent="WindowRooms" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -14.926438, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="WindowRooms/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.18588948, 0.98257065, 0, -0.98257065, -0.18588948, 0, 0, 0)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="WindowRooms/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.085434265, 0.99634373, 0, -0.99634373, -0.085434265, 0, 0, 0)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="WindowRooms/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.09951077, 0.9950364, 0, -0.9950364, 0.09951077, 0, 0, 0)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="WindowRooms/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.007644503, 0.99997073, 0, -0.99997073, -0.007644503, 0, 0, 0)
+
+[node name="Jalousie_wide_fin4_glass_0" parent="WindowRooms/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin4" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.021553107, 0.9997677, 0, -0.9997677, -0.021553107, 0, 0, 0)
+
+[node name="JalousieWindow4" parent="WindowRooms" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -13.147131, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="WindowRooms/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.7707468, 0.63714147, 0, -0.63714147, 0.7707468, 0, 0, 0)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="WindowRooms/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.84203833, 0.5394176, 0, -0.5394176, 0.84203833, 0, 0, 0)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="WindowRooms/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.86610395, 0.49986395, 0, -0.49986395, 0.86610395, 0, 0, 0)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="WindowRooms/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.7854466, 0.61892945, 0, -0.61892945, 0.7854466, 0, 0, 0)
+
+[node name="Jalousie_wide_fin4" parent="WindowRooms/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="5"]
+transform = Transform3D(99.99999, 0, 0, 0, -73.33147, 67.98893, 0, -67.98893, -73.33147, -20.210846, 212.36118, 0.32226563)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="WindowRooms"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.985731, 4.0145755, -13.815623)
+operation = 2
+use_collision = true
+size = Vector3(7.1479645, 2.682953, 1)
+material = SubResource("StandardMaterial3D_keade")
+
+[node name="Door1" parent="WindowRooms" instance=ExtResource("6_fxf57")]
+transform = Transform3D(0.39999998, 8.860986e-10, -1.1233681e-11, -8.8609875e-10, 0.39987153, -0.010135788, -1.1230128e-11, 0.010135788, 0.39987153, -20.684422, 0.6087558, -14.450044)
+
+[node name="WindowRooms" type="Node3D" parent="WindowRooms"]
+
+[node name="DiamondWindow" parent="WindowRooms/WindowRooms" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -21.638882, 4.7387166, -14.573852)
+
+[node name="DiamondWindow2" parent="WindowRooms/WindowRooms" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -19.608809, 4.7387166, -14.595803)
+
+[node name="DiamondWindow3" parent="WindowRooms/WindowRooms" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -17.885586, 4.7387166, -14.574196)
+
+[node name="DiamondWindow4" parent="WindowRooms/WindowRooms" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -16.16578, 4.7387166, -14.574196)
+
+[node name="DiamondWindow5" parent="WindowRooms/WindowRooms" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -14.38492, 4.7387166, -14.574196)
+
+[node name="JalousieWindow" parent="WindowRooms/WindowRooms" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -18.441292, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol" parent="WindowRooms/WindowRooms/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="0"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 120.36118, -5.534347)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="WindowRooms/WindowRooms/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.008453629, 1.110223e-16)
+
+[node name="Jalousie_wide_frame" parent="WindowRooms/WindowRooms/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="1"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -16.28189, 228.93402, -3.1503792)
+
+[node name="Jalousie_wide_fin1" parent="WindowRooms/WindowRooms/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="2"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 143.36119, -5.534347)
+
+[node name="Jalousie_wide_fin2" parent="WindowRooms/WindowRooms/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="3"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 166.36119, -5.534347)
+
+[node name="Jalousie_wide_fin3" parent="WindowRooms/WindowRooms/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="4"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 189.36119, -5.534347)
+
+[node name="Jalousie_wide_fin4" parent="WindowRooms/WindowRooms/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="5"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 212.36119, -5.534347)
+
+[node name="Jalousie_wide_fin5" parent="WindowRooms/WindowRooms/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="6"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 235.36119, -5.534347)
+
+[node name="JalousieWindow2" parent="WindowRooms/WindowRooms" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -16.67683, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="WindowRooms/WindowRooms/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.75705206, -0.6533545, 0, 0.6533545, 0.75705206, 0, 0, 0)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="WindowRooms/WindowRooms/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.8046866, -0.5936998, 0, 0.5936998, 0.8046866, 0, 0, 0)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="WindowRooms/WindowRooms/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.58916813, -0.80801046, 0, 0.80801046, 0.58916813, 0, 0, 0)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="WindowRooms/WindowRooms/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.74710244, -0.664709, 0, 0.664709, 0.74710244, 0, 0, 0)
+
+[node name="Jalousie_wide_fin4_glass_0" parent="WindowRooms/WindowRooms/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin4" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.7648989, -0.6441503, 0, 0.6441503, 0.7648989, 0, 0, 0)
+
+[node name="JalousieWindow3" parent="WindowRooms/WindowRooms" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -14.926438, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="WindowRooms/WindowRooms/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.18588948, 0.98257065, 0, -0.98257065, -0.18588948, 0, 0, 0)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="WindowRooms/WindowRooms/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.085434265, 0.99634373, 0, -0.99634373, -0.085434265, 0, 0, 0)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="WindowRooms/WindowRooms/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.09951077, 0.9950364, 0, -0.9950364, 0.09951077, 0, 0, 0)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="WindowRooms/WindowRooms/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.007644503, 0.99997073, 0, -0.99997073, -0.007644503, 0, 0, 0)
+
+[node name="Jalousie_wide_fin4_glass_0" parent="WindowRooms/WindowRooms/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin4" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.021553107, 0.9997677, 0, -0.9997677, -0.021553107, 0, 0, 0)
+
+[node name="JalousieWindow4" parent="WindowRooms/WindowRooms" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -13.147131, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="WindowRooms/WindowRooms/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.7707468, 0.63714147, 0, -0.63714147, 0.7707468, 0, 0, 0)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="WindowRooms/WindowRooms/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.84203833, 0.5394176, 0, -0.5394176, 0.84203833, 0, 0, 0)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="WindowRooms/WindowRooms/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.86610395, 0.49986395, 0, -0.49986395, 0.86610395, 0, 0, 0)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="WindowRooms/WindowRooms/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.7854466, 0.61892945, 0, -0.61892945, 0.7854466, 0, 0, 0)
+
+[node name="Jalousie_wide_fin4" parent="WindowRooms/WindowRooms/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="5"]
+transform = Transform3D(99.99999, 0, 0, 0, -73.33147, 67.98893, 0, -67.98893, -73.33147, -20.210846, 212.36118, 0.32226563)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="WindowRooms/WindowRooms"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.985731, 4.0145755, -13.815623)
+operation = 2
+size = Vector3(7.1479645, 2.682953, 1)
+material = SubResource("StandardMaterial3D_keade")
+
+[node name="Door1" parent="WindowRooms/WindowRooms" instance=ExtResource("6_fxf57")]
+transform = Transform3D(0.39999998, 8.860986e-10, -1.1233681e-11, -8.8609875e-10, 0.39987153, -0.010135788, -1.1230128e-11, 0.010135788, 0.39987153, -20.684422, 0.6087558, -14.450044)
+
+[node name="WindowRooms2" type="Node3D" parent="WindowRooms"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.8336, 0, 0)
+
+[node name="DiamondWindow" parent="WindowRooms/WindowRooms2" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -21.638882, 4.7387166, -14.573852)
+
+[node name="DiamondWindow2" parent="WindowRooms/WindowRooms2" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -19.608809, 4.7387166, -14.595803)
+
+[node name="DiamondWindow3" parent="WindowRooms/WindowRooms2" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -17.885586, 4.7387166, -14.574196)
+
+[node name="DiamondWindow4" parent="WindowRooms/WindowRooms2" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -16.16578, 4.7387166, -14.574196)
+
+[node name="DiamondWindow5" parent="WindowRooms/WindowRooms2" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -14.38492, 4.7387166, -14.574196)
+
+[node name="JalousieWindow" parent="WindowRooms/WindowRooms2" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -18.441292, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol" parent="WindowRooms/WindowRooms2/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="0"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 120.36118, -5.534347)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="WindowRooms/WindowRooms2/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.008453629, 1.110223e-16)
+
+[node name="Jalousie_wide_frame" parent="WindowRooms/WindowRooms2/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="1"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -16.28189, 228.93402, -3.1503792)
+
+[node name="Jalousie_wide_fin1" parent="WindowRooms/WindowRooms2/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="2"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 143.36119, -5.534347)
+
+[node name="Jalousie_wide_fin2" parent="WindowRooms/WindowRooms2/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="3"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 166.36119, -5.534347)
+
+[node name="Jalousie_wide_fin3" parent="WindowRooms/WindowRooms2/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="4"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 189.36119, -5.534347)
+
+[node name="Jalousie_wide_fin4" parent="WindowRooms/WindowRooms2/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="5"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 212.36119, -5.534347)
+
+[node name="Jalousie_wide_fin5" parent="WindowRooms/WindowRooms2/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="6"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 235.36119, -5.534347)
+
+[node name="JalousieWindow2" parent="WindowRooms/WindowRooms2" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -16.67683, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="WindowRooms/WindowRooms2/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.999481, -0.03221321, 0, 0.03221321, 0.999481, 0, 0.14644606, 0.0047199475)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="WindowRooms/WindowRooms2/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.99902606, 0.04412502, 0, -0.04412502, 0.99902606, 0, 0.1463794, -0.0064652907)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="WindowRooms/WindowRooms2/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.9661378, -0.2580267, 0, 0.2580267, 0.9661378, 0, 0.14156055, 0.037806615)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="WindowRooms/WindowRooms2/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.99888086, -0.047298253, 0, 0.047298253, 0.99888086, 0, 0.14635813, 0.0069302395)
+
+[node name="Jalousie_wide_fin4_glass_0" parent="WindowRooms/WindowRooms2/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin4" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.99979746, -0.02012232, 0, 0.02012232, 0.99979746, 0, 0.14649242, 0.0029483647)
+
+[node name="JalousieWindow3" parent="WindowRooms/WindowRooms2" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -14.926438, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="WindowRooms/WindowRooms2/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.18588948, 0.98257065, 0, -0.98257065, -0.18588948, 0, 0, 0)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="WindowRooms/WindowRooms2/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.085434265, 0.99634373, 0, -0.99634373, -0.085434265, 0, 0, 0)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="WindowRooms/WindowRooms2/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.09951077, 0.9950364, 0, -0.9950364, 0.09951077, 0, 0, 0)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="WindowRooms/WindowRooms2/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.007644503, 0.99997073, 0, -0.99997073, -0.007644503, 0, 0, 0)
+
+[node name="Jalousie_wide_fin4_glass_0" parent="WindowRooms/WindowRooms2/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin4" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.021553107, 0.9997677, 0, -0.9997677, -0.021553107, 0, 0, 0)
+
+[node name="JalousieWindow4" parent="WindowRooms/WindowRooms2" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -13.147131, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="WindowRooms/WindowRooms2/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.99879324, 0.049111247, 0, -0.049111247, -0.99879324, 0, 0, 0)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="WindowRooms/WindowRooms2/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.985556, 0.16934934, 0, -0.16934934, -0.985556, 0, 0, 0)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="WindowRooms/WindowRooms2/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.976661, 0.21478638, 0, -0.21478638, -0.976661, 0, 0, 0)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="WindowRooms/WindowRooms2/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.99737036, 0.072472245, 0, -0.072472245, -0.99737036, 0, 0, 0)
+
+[node name="Jalousie_wide_fin4" parent="WindowRooms/WindowRooms2/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="5"]
+transform = Transform3D(99.99999, 0, 0, 0, -73.33147, 67.98893, 0, -67.98893, -73.33147, -20.210846, 212.36118, 0.32226563)
+
+[node name="Jalousie_wide_fin4_glass_0" parent="WindowRooms/WindowRooms2/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin4" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.738526, 0.674225, 0, -0.674225, -0.738526, 0, 0, 0)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="WindowRooms/WindowRooms2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.985731, 4.0145755, -13.815623)
+operation = 2
+size = Vector3(7.1479645, 2.682953, 1)
+material = SubResource("StandardMaterial3D_keade")
+
+[node name="Door1" parent="WindowRooms/WindowRooms2" instance=ExtResource("6_fxf57")]
+transform = Transform3D(0.39999998, 8.860986e-10, -1.1233681e-11, -8.8609875e-10, 0.39987153, -0.010135788, -1.1230128e-11, 0.010135788, 0.39987153, -20.684422, 0.6087558, -14.450044)
+
+[node name="WindowRooms4" type="Node3D" parent="WindowRooms"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.81032, 0, 0)
+
+[node name="DiamondWindow" parent="WindowRooms/WindowRooms4" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -21.638882, 4.7387166, -14.573852)
+
+[node name="DiamondWindow2" parent="WindowRooms/WindowRooms4" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -19.608809, 4.7387166, -14.595803)
+
+[node name="DiamondWindow3" parent="WindowRooms/WindowRooms4" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -17.885586, 4.7387166, -14.574196)
+
+[node name="DiamondWindow4" parent="WindowRooms/WindowRooms4" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -16.16578, 4.7387166, -14.574196)
+
+[node name="DiamondWindow5" parent="WindowRooms/WindowRooms4" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -14.38492, 4.7387166, -14.574196)
+
+[node name="JalousieWindow" parent="WindowRooms/WindowRooms4" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -18.441292, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol" parent="WindowRooms/WindowRooms4/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="0"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 120.36118, -5.534347)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="WindowRooms/WindowRooms4/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.008453629, 1.110223e-16)
+
+[node name="Jalousie_wide_frame" parent="WindowRooms/WindowRooms4/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="1"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -16.28189, 228.93402, -3.1503792)
+
+[node name="Jalousie_wide_fin1" parent="WindowRooms/WindowRooms4/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="2"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 143.36119, -5.534347)
+
+[node name="Jalousie_wide_fin2" parent="WindowRooms/WindowRooms4/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="3"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 166.36119, -5.534347)
+
+[node name="Jalousie_wide_fin3" parent="WindowRooms/WindowRooms4/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="4"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 189.36119, -5.534347)
+
+[node name="Jalousie_wide_fin4" parent="WindowRooms/WindowRooms4/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="5"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 212.36119, -5.534347)
+
+[node name="Jalousie_wide_fin5" parent="WindowRooms/WindowRooms4/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="6"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 235.36119, -5.534347)
+
+[node name="JalousieWindow2" parent="WindowRooms/WindowRooms4" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -16.67683, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="WindowRooms/WindowRooms4/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.999481, -0.03221321, 0, 0.03221321, 0.999481, 0, 0.14644606, 0.0047199475)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="WindowRooms/WindowRooms4/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.99902606, 0.04412502, 0, -0.04412502, 0.99902606, 0, 0.1463794, -0.0064652907)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="WindowRooms/WindowRooms4/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.9661378, -0.2580267, 0, 0.2580267, 0.9661378, 0, 0.14156055, 0.037806615)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="WindowRooms/WindowRooms4/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.99888086, -0.047298253, 0, 0.047298253, 0.99888086, 0, 0.14635813, 0.0069302395)
+
+[node name="Jalousie_wide_fin4_glass_0" parent="WindowRooms/WindowRooms4/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin4" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.99979746, -0.02012232, 0, 0.02012232, 0.99979746, 0, 0.14649242, 0.0029483647)
+
+[node name="JalousieWindow3" parent="WindowRooms/WindowRooms4" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -14.926438, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="WindowRooms/WindowRooms4/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.18588948, 0.98257065, 0, -0.98257065, -0.18588948, 0, 0, 0)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="WindowRooms/WindowRooms4/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.085434265, 0.99634373, 0, -0.99634373, -0.085434265, 0, 0, 0)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="WindowRooms/WindowRooms4/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.09951077, 0.9950364, 0, -0.9950364, 0.09951077, 0, 0, 0)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="WindowRooms/WindowRooms4/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.007644503, 0.99997073, 0, -0.99997073, -0.007644503, 0, 0, 0)
+
+[node name="Jalousie_wide_fin4_glass_0" parent="WindowRooms/WindowRooms4/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin4" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.021553107, 0.9997677, 0, -0.9997677, -0.021553107, 0, 0, 0)
+
+[node name="JalousieWindow4" parent="WindowRooms/WindowRooms4" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -13.147131, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="WindowRooms/WindowRooms4/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.99879324, 0.049111247, 0, -0.049111247, -0.99879324, 0, 0, 0)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="WindowRooms/WindowRooms4/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.985556, 0.16934934, 0, -0.16934934, -0.985556, 0, 0, 0)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="WindowRooms/WindowRooms4/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.976661, 0.21478638, 0, -0.21478638, -0.976661, 0, 0, 0)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="WindowRooms/WindowRooms4/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.99737036, 0.072472245, 0, -0.072472245, -0.99737036, 0, 0, 0)
+
+[node name="Jalousie_wide_fin4" parent="WindowRooms/WindowRooms4/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="5"]
+transform = Transform3D(99.99999, 0, 0, 0, -73.33147, 67.98893, 0, -67.98893, -73.33147, -20.210846, 212.36118, 0.32226563)
+
+[node name="Jalousie_wide_fin4_glass_0" parent="WindowRooms/WindowRooms4/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin4" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.738526, 0.674225, 0, -0.674225, -0.738526, 0, 0, 0)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="WindowRooms/WindowRooms4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.985731, 4.0145755, -13.815623)
+operation = 2
+size = Vector3(7.1479645, 2.682953, 1)
+material = SubResource("StandardMaterial3D_keade")
+
+[node name="Door1" parent="WindowRooms/WindowRooms4" instance=ExtResource("6_fxf57")]
+transform = Transform3D(0.39999998, 8.860986e-10, -1.1233681e-11, -8.8609875e-10, 0.39987153, -0.010135788, -1.1230128e-11, 0.010135788, 0.39987153, -20.684422, 0.6087558, -14.450044)
+
+[node name="WindowRooms3" type="Node3D" parent="WindowRooms"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -59.26401, 0, 0)
+
+[node name="DiamondWindow" parent="WindowRooms/WindowRooms3" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -21.638882, 4.7387166, -14.573852)
+
+[node name="DiamondWindow2" parent="WindowRooms/WindowRooms3" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -19.608809, 4.7387166, -14.595803)
+
+[node name="DiamondWindow3" parent="WindowRooms/WindowRooms3" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -17.885586, 4.7387166, -14.574196)
+
+[node name="DiamondWindow4" parent="WindowRooms/WindowRooms3" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -16.16578, 4.7387166, -14.574196)
+
+[node name="DiamondWindow5" parent="WindowRooms/WindowRooms3" instance=ExtResource("13_nmws0")]
+transform = Transform3D(-1.09278474e-07, 2.5, 0, -2.5, -1.09278474e-07, 0, 0, 0, 2.5, -14.38492, 4.7387166, -14.574196)
+
+[node name="JalousieWindow" parent="WindowRooms/WindowRooms3" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -18.441292, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol" parent="WindowRooms/WindowRooms3/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="0"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 120.36118, -5.534347)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="WindowRooms/WindowRooms3/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.008453629, 1.110223e-16)
+
+[node name="Jalousie_wide_frame" parent="WindowRooms/WindowRooms3/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="1"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -16.28189, 228.93402, -3.1503792)
+
+[node name="Jalousie_wide_fin1" parent="WindowRooms/WindowRooms3/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="2"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 143.36119, -5.534347)
+
+[node name="Jalousie_wide_fin2" parent="WindowRooms/WindowRooms3/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="3"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 166.36119, -5.534347)
+
+[node name="Jalousie_wide_fin3" parent="WindowRooms/WindowRooms3/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="4"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 189.36119, -5.534347)
+
+[node name="Jalousie_wide_fin4" parent="WindowRooms/WindowRooms3/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="5"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 212.36119, -5.534347)
+
+[node name="Jalousie_wide_fin5" parent="WindowRooms/WindowRooms3/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="6"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 235.36119, -5.534347)
+
+[node name="JalousieWindow2" parent="WindowRooms/WindowRooms3" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -16.67683, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="WindowRooms/WindowRooms3/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.75705206, -0.6533545, 0, 0.6533545, 0.75705206, 0, 0, 0)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="WindowRooms/WindowRooms3/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.8046866, -0.5936998, 0, 0.5936998, 0.8046866, 0, 0, 0)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="WindowRooms/WindowRooms3/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.58916813, -0.80801046, 0, 0.80801046, 0.58916813, 0, 0, 0)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="WindowRooms/WindowRooms3/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.74710244, -0.664709, 0, 0.664709, 0.74710244, 0, 0, 0)
+
+[node name="Jalousie_wide_fin4_glass_0" parent="WindowRooms/WindowRooms3/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin4" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.7648989, -0.6441503, 0, 0.6441503, 0.7648989, 0, 0, 0)
+
+[node name="JalousieWindow3" parent="WindowRooms/WindowRooms3" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -14.926438, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="WindowRooms/WindowRooms3/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.18588948, 0.98257065, 0, -0.98257065, -0.18588948, 0, 0, 0)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="WindowRooms/WindowRooms3/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.085434265, 0.99634373, 0, -0.99634373, -0.085434265, 0, 0, 0)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="WindowRooms/WindowRooms3/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.09951077, 0.9950364, 0, -0.9950364, 0.09951077, 0, 0, 0)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="WindowRooms/WindowRooms3/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.007644503, 0.99997073, 0, -0.99997073, -0.007644503, 0, 0, 0)
+
+[node name="Jalousie_wide_fin4_glass_0" parent="WindowRooms/WindowRooms3/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin4" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.021553107, 0.9997677, 0, -0.9997677, -0.021553107, 0, 0, 0)
+
+[node name="JalousieWindow4" parent="WindowRooms/WindowRooms3" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -13.147131, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol" parent="WindowRooms/WindowRooms3/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="0"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 120.36118, 0.32230228)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="WindowRooms/WindowRooms3/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.7707468, 0.63714147, 0, -0.63714147, 0.7707468, 0, 0, 0)
+
+[node name="Jalousie_wide_fin1" parent="WindowRooms/WindowRooms3/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="2"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 143.36119, 0.32230228)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="WindowRooms/WindowRooms3/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.84203833, 0.5394176, 0, -0.5394176, 0.84203833, 0, 0, 0)
+
+[node name="Jalousie_wide_fin2" parent="WindowRooms/WindowRooms3/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="3"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 166.36119, 0.32230228)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="WindowRooms/WindowRooms3/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.86610395, 0.49986395, 0, -0.49986395, 0.86610395, 0, 0, 0)
+
+[node name="Jalousie_wide_fin3" parent="WindowRooms/WindowRooms3/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="4"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 189.36119, 0.32230228)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="WindowRooms/WindowRooms3/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.7854466, 0.61892945, 0, -0.61892945, 0.7854466, 0, 0, 0)
+
+[node name="Jalousie_wide_fin4" parent="WindowRooms/WindowRooms3/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="5"]
+transform = Transform3D(99.99999, 0, 0, 0, -4.3711384e-06, 99.99999, 0, -99.99999, -4.3711384e-06, -20.210846, 212.36118, 0.32226563)
+
+[node name="Jalousie_wide_fin5" parent="WindowRooms/WindowRooms3/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="6"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 235.36119, 0.32230228)
+
+[node name="Jalousie_wide_fin6" parent="WindowRooms/WindowRooms3/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="7"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 258.3612, 0.32230228)
+
+[node name="Jalousie_wide_fin7" parent="WindowRooms/WindowRooms3/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="8"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 281.3612, 0.32230228)
+
+[node name="Jalousie_wide_fin8" parent="WindowRooms/WindowRooms3/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="9"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 304.3612, 0.32230228)
+
+[node name="Jalousie_wide_fin9" parent="WindowRooms/WindowRooms3/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="10"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 329.1791, 0.32230228)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="WindowRooms/WindowRooms3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.985731, 4.0145755, -13.815623)
+operation = 2
+size = Vector3(7.1479645, 2.682953, 1)
+material = SubResource("StandardMaterial3D_keade")
+
+[node name="Door1" parent="WindowRooms/WindowRooms3" instance=ExtResource("6_fxf57")]
+transform = Transform3D(0.39999998, 8.860986e-10, -1.1233681e-11, -8.8609875e-10, 0.39987153, -0.010135788, -1.1230128e-11, 0.010135788, 0.39987153, -20.684422, 0.6087558, -14.450044)
+
+[node name="Player" parent="." groups=["player"] instance=ExtResource("17_3cp5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.954, 1.585, -16.085)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("14_keade")
+autoplay = true
+
+[node name="TrashBins" parent="." instance=ExtResource("15_gvesl")]
+transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, -49.118, 1.235558, -13.632103)
+
+[node name="ElectricFan" parent="." instance=ExtResource("16_yar4q")]
+transform = Transform3D(-0.099999994, 4.5783458e-10, 1.8055012e-09, 2.7755576e-17, 0.096932106, -0.024579803, -1.8626451e-09, -0.024579804, -0.0969321, -7.9397235, 5.4874, -14.922559)
+
+[node name="ElectricFan2" parent="." instance=ExtResource("16_yar4q")]
+transform = Transform3D(-0.099999994, 4.5783458e-10, 1.8055012e-09, 2.7755576e-17, 0.096932106, -0.024579803, -1.8626451e-09, -0.024579804, -0.0969321, -28.65195, 5.4874, -14.922559)
+
+[node name="ElectricFan3" parent="." instance=ExtResource("16_yar4q")]
+transform = Transform3D(-0.099999994, 4.5783458e-10, 1.8055012e-09, 2.7755576e-17, 0.096932106, -0.024579803, -1.8626451e-09, -0.024579804, -0.0969321, -66.989395, 5.4874, -14.922559)
+
+[node name="OtherWallRoom" type="Node3D" parent="."]
+transform = Transform3D(-1, 2.0811262e-16, -8.940697e-08, 4.0738886e-16, 1.0000002, 1.323489e-23, 8.940697e-08, 0, -1.0000002, -22.782848, -1.19209275e-07, -36.622124)
+
+[node name="JalousieWindow" parent="OtherWallRoom" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -18.441292, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol" parent="OtherWallRoom/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="0"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 120.36118, -5.534347)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="OtherWallRoom/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.008453629, 1.110223e-16)
+
+[node name="Jalousie_wide_frame" parent="OtherWallRoom/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="1"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -16.28189, 228.93402, 6.0816736)
+
+[node name="Jalousie_wide_fin1" parent="OtherWallRoom/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="2"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 143.36119, -5.534347)
+
+[node name="Jalousie_wide_fin2" parent="OtherWallRoom/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="3"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 166.36119, -5.534347)
+
+[node name="Jalousie_wide_fin3" parent="OtherWallRoom/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="4"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 189.36119, -5.534347)
+
+[node name="Jalousie_wide_fin4" parent="OtherWallRoom/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="5"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 212.36119, -5.534347)
+
+[node name="Jalousie_wide_fin5" parent="OtherWallRoom/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="6"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 235.36119, -5.534347)
+
+[node name="Jalousie_wide_fin6" parent="OtherWallRoom/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="7"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 258.3612, 0.32230228)
+
+[node name="Jalousie_wide_fin7" parent="OtherWallRoom/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="8"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 281.3612, 0.32230228)
+
+[node name="Jalousie_wide_fin8" parent="OtherWallRoom/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="9"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 304.3612, 0.32230228)
+
+[node name="Jalousie_wide_fin9" parent="OtherWallRoom/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="10"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 329.1791, 0.32230228)
+
+[node name="JalousieWindow2" parent="OtherWallRoom" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -16.67683, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol" parent="OtherWallRoom/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="0"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 120.36118, 0.32230228)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="OtherWallRoom/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.999481, -0.03221321, 0, 0.03221321, 0.999481, 0, 0.14644606, 0.0047199475)
+
+[node name="Jalousie_wide_fin1" parent="OtherWallRoom/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="2"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 143.36119, 0.32230228)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="OtherWallRoom/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.99902606, 0.04412502, 0, -0.04412502, 0.99902606, 0, 0.1463794, -0.0064652907)
+
+[node name="Jalousie_wide_fin2" parent="OtherWallRoom/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="3"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 166.36119, 0.32230228)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="OtherWallRoom/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.9661378, -0.2580267, 0, 0.2580267, 0.9661378, 0, 0.14156055, 0.037806615)
+
+[node name="Jalousie_wide_fin3" parent="OtherWallRoom/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="4"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 189.36119, 0.32230228)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="OtherWallRoom/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.99888086, -0.047298253, 0, 0.047298253, 0.99888086, 0, 0.14635813, 0.0069302395)
+
+[node name="Jalousie_wide_fin4" parent="OtherWallRoom/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="5"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 212.36119, 0.32230228)
+
+[node name="Jalousie_wide_fin4_glass_0" parent="OtherWallRoom/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin4" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.99979746, -0.02012232, 0, 0.02012232, 0.99979746, 0, 0.14649242, 0.0029483647)
+
+[node name="Jalousie_wide_fin5" parent="OtherWallRoom/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="6"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 235.36119, 0.32230228)
+
+[node name="Jalousie_wide_fin6" parent="OtherWallRoom/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="7"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 258.3612, 0.32230228)
+
+[node name="Jalousie_wide_fin7" parent="OtherWallRoom/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="8"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 281.3612, 0.32230228)
+
+[node name="Jalousie_wide_fin8" parent="OtherWallRoom/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="9"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 304.3612, 0.32230228)
+
+[node name="Jalousie_wide_fin9" parent="OtherWallRoom/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="10"]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, -20.210838, 329.1791, 0.32230228)
+
+[node name="JalousieWindow3" parent="OtherWallRoom" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -14.926438, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="OtherWallRoom/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.18588948, 0.98257065, 0, -0.98257065, -0.18588948, 0, 0, 0)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="OtherWallRoom/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.085434265, 0.99634373, 0, -0.99634373, -0.085434265, 0, 0, 0)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="OtherWallRoom/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.09951077, 0.9950364, 0, -0.9950364, 0.09951077, 0, 0, 0)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="OtherWallRoom/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.007644503, 0.99997073, 0, -0.99997073, -0.007644503, 0, 0, 0)
+
+[node name="Jalousie_wide_fin4_glass_0" parent="OtherWallRoom/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin4" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.021553107, 0.9997677, 0, -0.9997677, -0.021553107, 0, 0, 0)
+
+[node name="JalousieWindow4" parent="OtherWallRoom" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -13.147131, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="OtherWallRoom/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.99879324, 0.049111247, 0, -0.049111247, -0.99879324, 0, 0, 0)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="OtherWallRoom/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.985556, 0.16934934, 0, -0.16934934, -0.985556, 0, 0, 0)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="OtherWallRoom/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.976661, 0.21478638, 0, -0.21478638, -0.976661, 0, 0, 0)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="OtherWallRoom/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.99737036, 0.072472245, 0, -0.072472245, -0.99737036, 0, 0, 0)
+
+[node name="Jalousie_wide_fin4" parent="OtherWallRoom/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="5"]
+transform = Transform3D(99.99999, 0, 0, 0, -73.33147, 67.98893, 0, -67.98893, -73.33147, -20.210846, 212.36118, 0.32226563)
+
+[node name="Jalousie_wide_fin4_glass_0" parent="OtherWallRoom/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin4" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.738526, 0.674225, 0, -0.674225, -0.738526, 0, 0, 0)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="OtherWallRoom"]
+transform = Transform3D(1, 6.0880493e-22, 0, -1.2176099e-21, 1, -7.2575203e-29, 0, 9.072195e-30, 1, -16.004799, 4.684598, -13.91161)
+use_collision = true
+size = Vector3(7.257202, 1.5317383, 1)
+material = ExtResource("4_xyikb")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="OtherWallRoom"]
+transform = Transform3D(1, 4.3675136e-22, 0, -8.735027e-22, 1, -5.206482e-29, 0, 6.311026e-30, 1, -15.985729, 4.0145755, -13.81563)
+operation = 2
+use_collision = true
+size = Vector3(7.1479645, 2.682953, 1)
+material = SubResource("StandardMaterial3D_keade")
+
+[node name="Door1" parent="OtherWallRoom" instance=ExtResource("6_fxf57")]
+transform = Transform3D(0.39999998, 8.860986e-10, -1.1233681e-11, -8.8609875e-10, 0.39987153, -0.010135788, -1.1230128e-11, 0.010135788, 0.39987153, -20.684422, 0.6087558, -14.450044)
+
+[node name="OtherWallRoom2" type="Node3D" parent="."]
+transform = Transform3D(-1, 2.0811262e-16, -8.940697e-08, 4.0738886e-16, 1.0000002, 1.323489e-23, 8.940697e-08, 0, -1.0000002, -51.92592, -1.1920926e-07, -36.622124)
+
+[node name="JalousieWindow" parent="OtherWallRoom2" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -18.441292, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol" parent="OtherWallRoom2/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="0"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 120.36118, -5.534347)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="OtherWallRoom2/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.008453629, 1.110223e-16)
+
+[node name="Jalousie_wide_frame" parent="OtherWallRoom2/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="1"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -16.28189, 228.93402, 6.0816736)
+
+[node name="Jalousie_wide_fin1" parent="OtherWallRoom2/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="2"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 143.36119, -5.534347)
+
+[node name="Jalousie_wide_fin2" parent="OtherWallRoom2/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="3"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 166.36119, -5.534347)
+
+[node name="Jalousie_wide_fin3" parent="OtherWallRoom2/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="4"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 189.36119, -5.534347)
+
+[node name="Jalousie_wide_fin4" parent="OtherWallRoom2/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="5"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 212.36119, -5.534347)
+
+[node name="Jalousie_wide_fin5" parent="OtherWallRoom2/JalousieWindow/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="6"]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, 100, 0, -100, -1.1920931e-05, -20.210838, 235.36119, -5.534347)
+
+[node name="JalousieWindow2" parent="OtherWallRoom2" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -16.67683, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="OtherWallRoom2/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.999481, -0.03221321, 0, 0.03221321, 0.999481, 0, 0.14644606, 0.0047199475)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="OtherWallRoom2/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.99902606, 0.04412502, 0, -0.04412502, 0.99902606, 0, 0.1463794, -0.0064652907)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="OtherWallRoom2/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.9661378, -0.2580267, 0, 0.2580267, 0.9661378, 0, 0.14156055, 0.037806615)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="OtherWallRoom2/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.99888086, -0.047298253, 0, 0.047298253, 0.99888086, 0, 0.14635813, 0.0069302395)
+
+[node name="Jalousie_wide_fin4_glass_0" parent="OtherWallRoom2/JalousieWindow2/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin4" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.99979746, -0.02012232, 0, 0.02012232, 0.99979746, 0, 0.14649242, 0.0029483647)
+
+[node name="JalousieWindow3" parent="OtherWallRoom2" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -14.926438, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="OtherWallRoom2/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.9972021, 0.07475257, 0, -0.07475257, -0.9972021, 0, 0, 0)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="OtherWallRoom2/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.98450613, 0.1753496, 0, -0.1753496, -0.98450613, 0, 0, 0)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="OtherWallRoom2/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.9353761, 0.35365444, 0, -0.35365444, -0.9353761, 0, 0, 0)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="OtherWallRoom2/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.9678761, 0.25142747, 0, -0.25142747, -0.9678761, 0, 0, 0)
+
+[node name="Jalousie_wide_fin4_glass_0" parent="OtherWallRoom2/JalousieWindow3/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin4" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.9712798, 0.23794025, 0, -0.23794025, -0.9712798, 0, 0, 0)
+
+[node name="JalousieWindow4" parent="OtherWallRoom2" instance=ExtResource("16_gmxc1")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -13.147131, 1.8509068, -14.313937)
+
+[node name="Jalousie_wide_fincontrol_glass_0" parent="OtherWallRoom2/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fincontrol" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.99879324, 0.049111247, 0, -0.049111247, -0.99879324, 0, 0, 0)
+
+[node name="Jalousie_wide_fin1_glass_0" parent="OtherWallRoom2/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin1" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.985556, 0.16934934, 0, -0.16934934, -0.985556, 0, 0, 0)
+
+[node name="Jalousie_wide_fin2_glass_0" parent="OtherWallRoom2/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin2" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.976661, 0.21478638, 0, -0.21478638, -0.976661, 0, 0, 0)
+
+[node name="Jalousie_wide_fin3_glass_0" parent="OtherWallRoom2/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin3" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.99737036, 0.072472245, 0, -0.072472245, -0.99737036, 0, 0, 0)
+
+[node name="Jalousie_wide_fin4" parent="OtherWallRoom2/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode" index="5"]
+transform = Transform3D(99.99999, 0, 0, 0, -73.33147, 67.98893, 0, -67.98893, -73.33147, -20.210846, 212.36118, 0.32226563)
+
+[node name="Jalousie_wide_fin4_glass_0" parent="OtherWallRoom2/JalousieWindow4/Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_wide_fin4" index="2"]
+transform = Transform3D(1, 0, 0, 0, -0.738526, 0.674225, 0, -0.674225, -0.738526, 0, 0, 0)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="OtherWallRoom2"]
+transform = Transform3D(1, 6.0880493e-22, 0, -1.2176099e-21, 1, -7.2575203e-29, 0, 9.072195e-30, 1, -16.004799, 4.684598, -13.91161)
+use_collision = true
+size = Vector3(7.257202, 1.5317383, 1)
+material = ExtResource("4_xyikb")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="OtherWallRoom2"]
+transform = Transform3D(1, 4.3675136e-22, 0, -8.735027e-22, 1, -5.206482e-29, 0, 6.311026e-30, 1, -15.985729, 4.0145755, -13.81563)
+operation = 2
+use_collision = true
+size = Vector3(7.1479645, 2.682953, 1)
+material = SubResource("StandardMaterial3D_keade")
+
+[node name="Door1" parent="OtherWallRoom2" instance=ExtResource("6_fxf57")]
+transform = Transform3D(0.39999998, 8.860986e-10, -1.1233681e-11, -8.8609875e-10, 0.39987153, -0.010135788, -1.1230128e-11, 0.010135788, 0.39987153, -20.684422, 0.6087558, -14.450044)
+
+[node name="DoorOtherWall" parent="." instance=ExtResource("6_fxf57")]
+transform = Transform3D(0.39999998, 8.860986e-10, -1.1233681e-11, -8.8609875e-10, 0.39987153, -0.010135788, -1.1230128e-11, 0.010135788, 0.39987153, 17.134596, 0.63405097, -22.471748)
+
+[node name="WoodStairs" parent="." instance=ExtResource("17_y7q4l")]
+transform = Transform3D(-2.4041265e-07, 0, 5.5, 0, 5.5, 0, -5.5, 0, -2.4041265e-07, 30.077904, -7.7266464, -18.322485)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="WoodStairs"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WoodStairs/StaticBody3D"]
+transform = Transform3D(1, 1.5987212e-14, 3.5527137e-15, 0, 0.8866157, -0.462507, -7.1054274e-15, 0.462507, 0.8866157, 0.08969116, 0.58077025, -0.7773291)
+shape = SubResource("BoxShape3D_y7q4l")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="WoodStairs/StaticBody3D"]
+transform = Transform3D(1, 1.5987212e-14, 3.5527137e-15, 0, 0.8866157, -0.462507, -7.1054274e-15, 0.462507, 0.8866157, 0.08969116, 0.032746673, 0.27321994)
+shape = SubResource("BoxShape3D_y7q4l")
+
+[node name="WoodStairs2" parent="WoodStairs" instance=ExtResource("17_y7q4l")]
+transform = Transform3D(1, 0, 3.5527137e-15, 0, 1, 0, -3.5527137e-15, 0, 1, 0, -0.18108127, 0.19828987)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.679527, -0.19337654, -13.671971)
+use_collision = true
+size = Vector3(40.884888, 20.575779, 1)
+material = SubResource("StandardMaterial3D_172kp")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="."]
+transform = Transform3D(0, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, 0, 60.186913, -6.2261887, -39.979946)
+use_collision = true
+size = Vector3(58.18007, 32.641403, 1)
+material = SubResource("StandardMaterial3D_172kp")
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="."]
+transform = Transform3D(-0.9999998, 0, 0, 0, 1, 0, 0, 0, -0.9999998, 40.85145, 7.300495, -47.231934)
+use_collision = true
+size = Vector3(58.18007, 49.87855, 1)
+material = SubResource("StandardMaterial3D_bje8i")
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="."]
+transform = Transform3D(-1.4901161e-08, 0, -0.99999976, 0, 1, 0, 0.99999976, 0, -1.4901161e-08, 23.971674, -21.265438, -47.216557)
+use_collision = true
+size = Vector3(58.18007, 29.605957, 1)
+material = SubResource("StandardMaterial3D_bje8i")
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="."]
+transform = Transform3D(0.9999997, 0, -2.9802322e-08, 0, 1, 0, 2.9802322e-08, 0, 0.9999997, 37.594337, -21.246517, -31.64016)
+use_collision = true
+size = Vector3(58.18007, 29.643799, 1)
+material = SubResource("StandardMaterial3D_bje8i")
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="."]
+transform = Transform3D(-0.9999998, 0, 0, 0, 2.9802322e-08, -0.99999976, 0, -1, -1.4901161e-08, 40.793266, -17.647432, -41.67125)
+use_collision = true
+size = Vector3(58.18007, 23.401012, 1)
+material = SubResource("StandardMaterial3D_bje8i")
+
+[node name="Stairs" parent="." instance=ExtResource("19_172kp")]
+transform = Transform3D(-4.9910793, 0, -0.29853535, 0, 5, 0, 0.29853535, 0, -4.9910793, 55.772198, -17.787405, -69.11079)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Stairs"]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2772788, 0.83587426, -4.0792613)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Stairs/StaticBody3D"]
+unique_name_in_owner = true
+transform = Transform3D(1, 1.5987212e-14, 3.5527137e-15, 0, 0.8866157, -0.462507, -7.1054274e-15, 0.462507, 0.8866157, 0.08969116, 0.58077025, -0.7773291)
+shape = SubResource("BoxShape3D_y7q4l")
+
+[node name="Stairs2" parent="." instance=ExtResource("19_172kp")]
+transform = Transform3D(-4.9987006, 0, -0.11396006, 0, 5, 0, 0.11396006, 0, -4.9987006, 19.180328, 4.197816, -66.92208)
+
+[node name="Fence" parent="." instance=ExtResource("20_bje8i")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 35.303936, -4.4858294, -39.274754)
+
+[node name="Fence2" parent="." instance=ExtResource("20_bje8i")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 39.32804, -4.4858294, -39.274754)
+
+[node name="Fence3" parent="." instance=ExtResource("20_bje8i")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 43.36994, -4.4858294, -39.274754)
+
+[node name="Fence4" parent="." instance=ExtResource("20_bje8i")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 47.394268, -4.4858294, -39.274754)
+
+[node name="Fence5" parent="." instance=ExtResource("20_bje8i")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 48.437325, -4.4858294, -39.274754)
+
+[node name="Fence8" parent="." instance=ExtResource("20_bje8i")]
+transform = Transform3D(-7.990063e-08, -3.5477182e-08, 2, -0.81162333, 1.8279134, 0, -1.8279134, -0.81162333, -8.742278e-08, 49.6481, -6.925372, -42.184296)
+
+[node name="Fence9" parent="." instance=ExtResource("20_bje8i")]
+transform = Transform3D(-7.990063e-08, -3.5477182e-08, 2, -0.81162333, 1.8279134, 0, -1.8279134, -0.81162333, -8.742278e-08, 49.6481, -8.378321, -45.45658)
+
+[node name="Fence6" parent="." instance=ExtResource("20_bje8i")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 36.5833, -4.4858294, -39.274754)
+
+[node name="Fence7" parent="." instance=ExtResource("20_bje8i")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 41.529316, -4.4858294, -39.274754)
+
+[node name="ArmChair" parent="." instance=ExtResource("21_xyikb")]
+transform = Transform3D(0.5120923, 0, 0.31266832, 0, 0.6, 0, -0.31266832, 0, 0.5120923, -45.163677, 0.53802514, -20.0548)
+
+[node name="ArmChair2" parent="." instance=ExtResource("21_xyikb")]
+transform = Transform3D(0.07142711, 0, 0.59573334, 0, 0.6, 0, -0.59573334, 0, 0.07142711, -45.502197, 0.53802514, -18.781025)
+
+[node name="ArmChair11" parent="." instance=ExtResource("21_xyikb")]
+transform = Transform3D(0.07133764, -0.0035738654, 0.5957333, 0.030021086, 0.5992485, 0, -0.5949872, 0.029807603, 0.071427114, -46.87869, 1.5681038, -18.335571)
+
+[node name="ArmChair12" parent="." instance=ExtResource("21_xyikb")]
+transform = Transform3D(0.07133764, -0.0035738654, 0.5957333, 0.030021086, 0.5992485, 0, -0.5949872, 0.029807603, 0.071427114, -47.122837, 1.4653581, -16.299257)
+
+[node name="ArmChair3" parent="." instance=ExtResource("21_xyikb")]
+transform = Transform3D(0.07142711, 0, 0.59573334, 0, 0.6, 0, -0.59573334, 0, 0.07142711, -44.49705, 0.53802514, -21.846642)
+
+[node name="ArmChair4" parent="." instance=ExtResource("21_xyikb")]
+transform = Transform3D(0.07142711, 0, 0.59573334, 0, 0.6, 0, -0.59573334, 0, 0.07142711, -46.632523, 0.53802514, -17.512695)
+
+[node name="ArmChair5" parent="." instance=ExtResource("21_xyikb")]
+transform = Transform3D(-0.13756102, 0, 0.584018, 0, 0.6, 0, -0.584018, 0, -0.13756102, -46.227947, 0.53802514, -16.248861)
+
+[node name="ArmChair9" parent="." instance=ExtResource("21_xyikb")]
+transform = Transform3D(-0.014900096, 0, 0.599815, 0, 0.6, 0, -0.599815, 0, -0.014900096, -45.981956, 0.43656588, -15.204502)
+
+[node name="ArmChair10" parent="." instance=ExtResource("21_xyikb")]
+transform = Transform3D(-0.34417686, 0.24813864, -0.4242281, 0.07836631, 0.53899175, 0.25168753, 0.48518145, 0.08896634, -0.34159032, -45.02423, 1.0337927, -15.502442)
+
+[node name="ArmChair6" parent="." instance=ExtResource("21_xyikb")]
+transform = Transform3D(-0.13756102, -0.25922745, 0.52333367, 3.7252903e-09, 0.53765506, 0.2663214, -0.584018, 0.06105907, -0.123267286, -45.90026, 1.213185, -21.62794)
+
+[node name="ArmChair7" parent="." instance=ExtResource("21_xyikb")]
+transform = Transform3D(0.17206112, 0.21838942, 0.53169644, 0.14609218, 0.52016604, -0.26092994, -0.55592453, 0.20428765, 0.095992245, -47.31972, 1.55809, -20.685171)
+
+[node name="ArmChair8" parent="." instance=ExtResource("21_xyikb")]
+transform = Transform3D(0.17249641, 0.0126041565, 0.57453126, 0.04280532, 0.5979075, -0.025968764, -0.5730731, 0.04845421, 0.1709956, -47.94143, 0.6444615, -19.84393)
+
+[node name="SlimeyMonster" parent="." instance=ExtResource("22_frgbo")]
+transform = Transform3D(0.06563835, 0, 0.06157603, 0, 0.09, 0, -0.06157603, 0, 0.06563835, -17.506369, 2.3115926, -17.184547)
+
+[node name="MonsterSprite" parent="SlimeyMonster" index="0"]
+frame_progress = 0.74511826
+monster_sfx = Array[AudioStream]([])
+
+[node name="EnemyHitArea" parent="SlimeyMonster" index="1"]
+enemy_scenes = ExtResource("22_frgbo")
+target_arena = "res://scenes/Arenas/hallway_arena.tscn"
+
+[node name="CollisionShape3D" parent="SlimeyMonster/EnemyHitArea" index="0"]
+transform = Transform3D(1, 0, 5.9604645e-08, 0, 0.9999994, 0, -5.9604645e-08, 0, 1, 0, -4.79303, 0)
+
+[editable path="Classroom/Door1"]
+[editable path="Classroom/JalousieWindow3"]
+[editable path="Classroom/JalousieWindow4"]
+[editable path="WindowRooms/JalousieWindow"]
+[editable path="WindowRooms/JalousieWindow2"]
+[editable path="WindowRooms/JalousieWindow3"]
+[editable path="WindowRooms/JalousieWindow4"]
+[editable path="WindowRooms/Door1"]
+[editable path="WindowRooms/WindowRooms/JalousieWindow"]
+[editable path="WindowRooms/WindowRooms/JalousieWindow2"]
+[editable path="WindowRooms/WindowRooms/JalousieWindow3"]
+[editable path="WindowRooms/WindowRooms/JalousieWindow4"]
+[editable path="WindowRooms/WindowRooms/Door1"]
+[editable path="WindowRooms/WindowRooms2/JalousieWindow"]
+[editable path="WindowRooms/WindowRooms2/JalousieWindow2"]
+[editable path="WindowRooms/WindowRooms2/JalousieWindow3"]
+[editable path="WindowRooms/WindowRooms2/JalousieWindow4"]
+[editable path="WindowRooms/WindowRooms2/Door1"]
+[editable path="WindowRooms/WindowRooms4/JalousieWindow"]
+[editable path="WindowRooms/WindowRooms4/JalousieWindow2"]
+[editable path="WindowRooms/WindowRooms4/JalousieWindow3"]
+[editable path="WindowRooms/WindowRooms4/JalousieWindow4"]
+[editable path="WindowRooms/WindowRooms4/Door1"]
+[editable path="WindowRooms/WindowRooms3/JalousieWindow"]
+[editable path="WindowRooms/WindowRooms3/JalousieWindow2"]
+[editable path="WindowRooms/WindowRooms3/JalousieWindow3"]
+[editable path="WindowRooms/WindowRooms3/JalousieWindow4"]
+[editable path="WindowRooms/WindowRooms3/Door1"]
+[editable path="OtherWallRoom/JalousieWindow"]
+[editable path="OtherWallRoom/JalousieWindow2"]
+[editable path="OtherWallRoom/JalousieWindow3"]
+[editable path="OtherWallRoom/JalousieWindow4"]
+[editable path="OtherWallRoom/Door1"]
+[editable path="OtherWallRoom2/JalousieWindow"]
+[editable path="OtherWallRoom2/JalousieWindow2"]
+[editable path="OtherWallRoom2/JalousieWindow3"]
+[editable path="OtherWallRoom2/JalousieWindow4"]
+[editable path="OtherWallRoom2/Door1"]
+[editable path="DoorOtherWall"]
+[editable path="SlimeyMonster"]

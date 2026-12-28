@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://b12w8gvpy3je8"]
+
+[ext_resource type="Texture2D" uid="uid://curahmwn5nthu" path="res://assets/3d objects/wall/WallTop/wall_001_wall3t_normal.png" id="1_te8x4"]
+
+[resource]
+roughness_texture = ExtResource("1_te8x4")

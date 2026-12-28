@@ -1,0 +1,66 @@
+[gd_scene load_steps=6 format=3 uid="uid://bh18epi6xmyi5"]
+
+[ext_resource type="Script" uid="uid://ct3re8165qmjv" path="res://scripts/scene_transitions.gd" id="1_e3sh4"]
+[ext_resource type="AudioStream" uid="uid://er6lfruv5e2o" path="res://assets/sounds/start.mp3" id="2_yqtup"]
+
+[sub_resource type="Animation" id="Animation_yqtup"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer20/FadeToBlack:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_e3sh4"]
+resource_name = "scene_transition"
+length = 3.0
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer20/FadeToBlack:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2, 3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 1), Color(0, 0, 0, 1), Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_yqtup"]
+_data = {
+&"RESET": SubResource("Animation_yqtup"),
+&"scene_transition": SubResource("Animation_e3sh4")
+}
+
+[node name="SceneTransitions" type="Node"]
+script = ExtResource("1_e3sh4")
+transition_sfx = Array[AudioStream]([ExtResource("2_yqtup")])
+
+[node name="CanvasLayer20" type="CanvasLayer" parent="."]
+layer = 20
+
+[node name="FadeToBlack" type="ColorRect" parent="CanvasLayer20"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_yqtup")
+}
+
+[node name="SFX" type="AudioStreamPlayer" parent="."]
+
+[connection signal="play_sound_transition" from="." to="." method="_on_play_sound_transition"]

@@ -1,0 +1,49 @@
+[gd_scene load_steps=5 format=3 uid="uid://oamdeqrm88qn"]
+
+[ext_resource type="Script" uid="uid://cgj5wvd138ph5" path="res://scripts/death_screen.gd" id="1_dwo6e"]
+[ext_resource type="Texture2D" uid="uid://5x1ed3hb024v" path="res://assets/Screens/Lose_screen.png" id="1_uyutr"]
+[ext_resource type="FontFile" uid="uid://drw2vpejwn632" path="res://assets/font/antiquity-print.ttf" id="3_mqh5l"]
+[ext_resource type="AudioStream" uid="uid://8xvjfichurf3" path="res://assets/sounds/686659__xkeril__i-shouldnt-have-agreed.wav" id="4_7ns25"]
+
+[node name="DeathScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_dwo6e")
+
+[node name="Lose" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_uyutr")
+
+[node name="Button" type="Button" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -52.0
+offset_top = -133.0
+offset_right = 52.0
+offset_bottom = -66.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("3_mqh5l")
+theme_override_font_sizes/font_size = 26
+text = "Retry"
+flat = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_7ns25")
+autoplay = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

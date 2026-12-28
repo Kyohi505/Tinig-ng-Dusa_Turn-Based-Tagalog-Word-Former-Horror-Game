@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://11f1bjusexf6"]
+
+[ext_resource type="PackedScene" uid="uid://duyb0jikk2w1u" path="res://assets/3d objects/metal_fence_mid/scene.gltf" id="1_jwj22"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_eomq0"]
+size = Vector3(1.8476563, 1.4741211, 1)
+
+[node name="Fence" instance=ExtResource("1_jwj22")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1537385, 0)
+shape = SubResource("BoxShape3D_eomq0")

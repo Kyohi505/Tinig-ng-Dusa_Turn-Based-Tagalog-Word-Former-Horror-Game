@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://kxbok1samb4u"]
+
+[ext_resource type="Texture2D" uid="uid://dgke4u33l87xa" path="res://assets/3d objects/wall/WallBottom/wall_003_wall3t_normal.png" id="1_d3iih"]
+[ext_resource type="Texture2D" uid="uid://7jtq568uukj4" path="res://assets/3d objects/wall/WallBottom/wall_003_wall3t_metallic-wall3t_roughness.png" id="1_quyhf"]
+
+[resource]
+albedo_color = Color(0.5904411, 0.59044117, 0.5904411, 1)
+metallic = 1.0
+metallic_texture = ExtResource("1_quyhf")
+roughness_texture = ExtResource("1_d3iih")

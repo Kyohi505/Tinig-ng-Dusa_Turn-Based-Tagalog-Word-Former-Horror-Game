@@ -1,0 +1,24 @@
+[gd_scene load_steps=3 format=3 uid="uid://bq1l7cbdvah4l"]
+
+[ext_resource type="PackedScene" uid="uid://c41aen68b688e" path="res://assets/3d objects/door/scene.gltf" id="1_6nnep"]
+[ext_resource type="PackedScene" uid="uid://bfwny8q6ntsbd" path="res://scenes/interactableDoor.tscn" id="2_kfjqq"]
+
+[node name="Door" instance=ExtResource("1_6nnep")]
+
+[node name="Door_with_Frame" parent="Sketchfab_model/Collada visual scene group/SketchUp/instance_0" index="0"]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, -59.797066, -1.0369582, 0)
+
+[node name="group_0" parent="Sketchfab_model/Collada visual scene group/SketchUp/instance_0/Door_with_Frame" index="0"]
+transform = Transform3D(0.9997975, -0.02012229, 0, 0.02012229, 0.9997975, 0, 0, 0, 1, 2.2718558, -1.6331607, 0.1377953)
+
+[node name="instance_1" parent="Sketchfab_model/Collada visual scene group/SketchUp/instance_0/Door_with_Frame/group_0" index="12"]
+transform = Transform3D(0.0047541554, 0.9999552, 0.008186844, 0.0077650533, 0.008149776, -0.9999366, -0.99995846, 0.004817426, -0.00772596, 33.82639, 2.78715, 38.0938)
+
+[node name="instance_2" parent="Sketchfab_model/Collada visual scene group/SketchUp/instance_0/Door_with_Frame/group_0" index="13"]
+transform = Transform3D(0.004754245, 0.9999552, -0.008186844, 0.0077650542, 0.008149775, 0.9999366, -0.99995846, 0.0048175156, 0.00772596, 33.82639, 4.479726, 38.11684)
+
+[node name="instance_3" parent="Sketchfab_model/Collada visual scene group/SketchUp/instance_0/Door_with_Frame" index="1"]
+transform = Transform3D(-4.371139e-08, 1, 8.742278e-08, 1, 4.371139e-08, -1.177029e-14, 1.559166e-14, -8.742278e-08, 1, 38.93701, 4.638236, 34.84252)
+
+[node name="DoorArea" parent="." index="1" instance=ExtResource("2_kfjqq")]
+is_locked = true

@@ -1,0 +1,46 @@
+[gd_scene load_steps=2 format=3 uid="uid://hx5nxw54rs8q"]
+
+[ext_resource type="Script" uid="uid://dft45ixtn2y8y" path="res://scripts/battle_ui.gd" id="1_sp7ij"]
+
+[node name="BattleUi" type="CanvasLayer"]
+script = ExtResource("1_sp7ij")
+
+[node name="PlayerMenu" type="VBoxContainer" parent="."]
+offset_left = 490.0
+offset_top = 236.0
+offset_right = 555.0
+offset_bottom = 337.0
+mouse_filter = 2
+
+[node name="ButtonAttack" type="Button" parent="PlayerMenu"]
+layout_mode = 2
+text = "Attack"
+
+[node name="ButtonSkills" type="Button" parent="PlayerMenu"]
+layout_mode = 2
+text = "Skills"
+
+[node name="ButtonDefend" type="Button" parent="PlayerMenu"]
+layout_mode = 2
+text = "Defend"
+
+[node name="ProgressBar" type="ProgressBar" parent="."]
+offset_left = 18.0
+offset_top = 277.0
+offset_right = 151.0
+offset_bottom = 304.0
+
+[node name="TileAttack" type="CanvasLayer" parent="."]
+scale = Vector2(0.55, 0.55)
+transform = Transform2D(0.55, 0, 0, 0.55, 0, 0)
+
+[node name="WordPlacement" type="Marker2D" parent="TileAttack"]
+position = Vector2(600, 129.0909)
+
+[node name="LetterGridPlacement" type="Node2D" parent="TileAttack"]
+scale = Vector2(0.5, 0.5)
+
+[node name="LetterGrid" type="Marker2D" parent="TileAttack/LetterGridPlacement"]
+position = Vector2(680, 307.2727)
+
+[connection signal="pressed" from="PlayerMenu/ButtonAttack" to="." method="_on_button_attack_pressed"]

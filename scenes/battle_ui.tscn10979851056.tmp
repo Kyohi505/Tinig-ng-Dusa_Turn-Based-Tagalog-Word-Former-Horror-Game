@@ -1,0 +1,177 @@
+[gd_scene load_steps=3 format=3 uid="uid://hx5nxw54rs8q"]
+
+[ext_resource type="Script" uid="uid://dft45ixtn2y8y" path="res://scripts/battle_ui.gd" id="1_sp7ij"]
+[ext_resource type="Script" uid="uid://bsaj2i38fgng6" path="res://scripts/dialog_box_manager.gd" id="2_p4gof"]
+
+[node name="BattleUi" type="CanvasLayer"]
+script = ExtResource("1_sp7ij")
+
+[node name="RageBar" type="ProgressBar" parent="."]
+offset_left = 18.0
+offset_top = 236.0
+offset_right = 151.0
+offset_bottom = 263.0
+
+[node name="HealthBar" type="ProgressBar" parent="."]
+offset_left = 18.0
+offset_top = 277.0
+offset_right = 151.0
+offset_bottom = 304.0
+
+[node name="ButtonConfirm" type="Button" parent="."]
+visible = false
+offset_left = 282.0
+offset_top = 236.0
+offset_right = 329.0
+offset_bottom = 267.0
+text = "Fight"
+
+[node name="ButtonRageConfirm" type="Button" parent="."]
+visible = false
+offset_left = 58.0
+offset_top = 187.0
+offset_right = 104.0
+offset_bottom = 218.0
+text = "Rage"
+
+[node name="PlayerMenu" type="VBoxContainer" parent="."]
+offset_left = 490.0
+offset_top = 236.0
+offset_right = 555.0
+offset_bottom = 337.0
+mouse_filter = 2
+
+[node name="ButtonAttack" type="Button" parent="PlayerMenu"]
+layout_mode = 2
+text = "Attack"
+
+[node name="ButtonSkills" type="Button" parent="PlayerMenu"]
+layout_mode = 2
+text = "Skills"
+
+[node name="ButtonDefend" type="Button" parent="PlayerMenu"]
+layout_mode = 2
+text = "Defend"
+
+[node name="SkillsMenu" type="HBoxContainer" parent="."]
+visible = false
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -167.0
+offset_top = -89.0
+offset_right = -69.0
+offset_bottom = -58.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="ButtonResetGrid" type="Button" parent="SkillsMenu"]
+layout_mode = 2
+text = "Reset"
+
+[node name="ButtonHeal" type="Button" parent="SkillsMenu"]
+layout_mode = 2
+text = "Heal"
+
+[node name="TileAttack" type="CanvasLayer" parent="."]
+visible = false
+
+[node name="WordPlacement" type="Node2D" parent="TileAttack"]
+position = Vector2(342, 85)
+scale = Vector2(0.5, 0.5)
+
+[node name="LetterGrid" type="Node2D" parent="TileAttack"]
+position = Vector2(458, 154)
+scale = Vector2(0.4, 0.4)
+
+[node name="QTEContainer" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="QTEMarkers" type="Node2D" parent="QTEContainer"]
+
+[node name="LetterMarker1" type="Marker2D" parent="QTEContainer/QTEMarkers"]
+position = Vector2(73, 53)
+scale = Vector2(0.6, 0.6)
+
+[node name="LetterMarker2" type="Marker2D" parent="QTEContainer/QTEMarkers"]
+position = Vector2(151, 100)
+scale = Vector2(0.8, 0.8)
+
+[node name="LetterMarker3" type="Marker2D" parent="QTEContainer/QTEMarkers"]
+position = Vector2(473, 100)
+scale = Vector2(0.9, 0.9)
+
+[node name="LetterMarker4" type="Marker2D" parent="QTEContainer/QTEMarkers"]
+position = Vector2(555, 53)
+scale = Vector2(0.9, 0.9)
+
+[node name="LetterMarker5" type="Marker2D" parent="QTEContainer/QTEMarkers"]
+position = Vector2(555, 128)
+scale = Vector2(0.7, 0.7)
+
+[node name="LetterMarker6" type="Marker2D" parent="QTEContainer/QTEMarkers"]
+position = Vector2(308, 53)
+scale = Vector2(0.8, 0.8)
+
+[node name="LetterMarker7" type="Marker2D" parent="QTEContainer/QTEMarkers"]
+position = Vector2(73, 128)
+scale = Vector2(0.6, 0.6)
+
+[node name="QTEWordPlacement" type="Node2D" parent="QTEContainer"]
+position = Vector2(340, 154)
+scale = Vector2(0.5, 0.5)
+
+[node name="QTETimerLabel" type="Label" parent="QTEContainer"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.71900004
+anchor_right = 0.5
+anchor_bottom = 0.71900004
+offset_left = -20.0
+offset_top = -11.340027
+offset_right = 20.0
+offset_bottom = 11.659973
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SFXPlayer" type="AudioStreamPlayer2D" parent="."]
+
+[node name="DialogBoxManager" type="CanvasLayer" parent="."]
+visible = false
+script = ExtResource("2_p4gof")
+
+[node name="DialogBox" type="Panel" parent="DialogBoxManager"]
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.82600003
+anchor_right = 0.5
+anchor_bottom = 0.82600003
+offset_left = -150.0
+offset_top = -37.360016
+offset_right = 152.0
+offset_bottom = 37.639984
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="DialogLabel" type="Label" parent="DialogBoxManager/DialogBox"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[connection signal="pressed" from="ButtonConfirm" to="." method="_on_button_confirm_pressed"]
+[connection signal="pressed" from="ButtonRageConfirm" to="." method="_on_button_rage_confirm_pressed"]
+[connection signal="pressed" from="PlayerMenu/ButtonAttack" to="." method="_on_button_attack_pressed"]
+[connection signal="pressed" from="PlayerMenu/ButtonSkills" to="." method="_on_button_skills_pressed"]
+[connection signal="pressed" from="PlayerMenu/ButtonDefend" to="." method="_on_button_defend_pressed"]
+[connection signal="pressed" from="SkillsMenu/ButtonResetGrid" to="." method="_on_button_reset_grid_pressed"]
+[connection signal="pressed" from="SkillsMenu/ButtonHeal" to="." method="_on_button_heal_pressed"]

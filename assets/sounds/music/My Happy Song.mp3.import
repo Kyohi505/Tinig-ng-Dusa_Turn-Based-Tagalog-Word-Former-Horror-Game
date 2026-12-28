@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dv0rpcv62ofml"
+path="res://.godot/imported/My Happy Song.mp3-1a2b097c1cc22b06499466fd966f4f7c.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/music/My Happy Song.mp3"
+dest_files=["res://.godot/imported/My Happy Song.mp3-1a2b097c1cc22b06499466fd966f4f7c.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

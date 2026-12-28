@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://brjhuj0yo53iv"]
+
+[ext_resource type="PackedScene" uid="uid://8gcaeuk3bg8j" path="res://assets/3d objects/whiteboard_low-poly/scene.gltf" id="1_8b2sc"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bhgkm"]
+size = Vector3(1.3122559, 0.6069336, 0.060302734)
+
+[node name="Whiteboard" instance=ExtResource("1_8b2sc")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.31491596, 0)
+shape = SubResource("BoxShape3D_bhgkm")

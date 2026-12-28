@@ -1,0 +1,225 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://c57v8yx86n4hv"
+path="res://.godot/imported/scene.gltf-63c14d897d2fae9fb1892fb2ba6483b5.scn"
+
+[deps]
+
+source_file="res://assets/3d objects/Windows/animated_window_systems/scene.gltf"
+dest_files=["res://.godot/imported/scene.gltf-63c14d897d2fae9fb1892fb2ba6483b5.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"nodes": {
+"PATH:AnimationPlayer": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_narrow_fin1": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_narrow_fin10": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_narrow_fin11": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_narrow_fin12": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_narrow_fin13": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_narrow_fin14": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_narrow_fin15": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_narrow_fin16": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_narrow_fin17": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_narrow_fin18": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_narrow_fin2": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_narrow_fin3": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_narrow_fin4": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_narrow_fin5": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_narrow_fin6": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_narrow_fin7": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_narrow_fin8": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_narrow_finc9": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_narrow_fincontrol": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/Jalousie_narrow_frame": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/awning_armature": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/awning_frame": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/awning_lattice_armature": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/awning_lattice_frame": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/casement_bridged_frame": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/casement_bridged_panelL": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/casement_bridged_panelR": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/casement_frame": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/casement_panelL": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/casement_panelR": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/fixed": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/fixed_lattice": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/holding_frame": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/holding_panels": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/pivoting_frame": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/pivoting_handle": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/pivoting_lattice_frame": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/pivoting_lattice_panel": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/pivoting_lattice_window": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/pivoting_panel": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/revolving_door": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/revolving_frame": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/sliding_horizontal_4panels_frame": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/sliding_horizontal_4panels_windowL1": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/sliding_horizontal_4panels_windowL2": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/sliding_horizontal_4panels_windowR1": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/sliding_horizontal_4panels_windowR2": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/sliding_horizontal_frame": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/sliding_horizontal_lattice_frame": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/sliding_horizontal_lattice_windowL": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/sliding_horizontal_lattice_windowR": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/sliding_horizontal_windowL": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/sliding_horizontal_windowR": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/sliding_vertical_frame": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/sliding_vertical_lattice_frame": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/sliding_vertical_lattice_windowB": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/sliding_vertical_lattice_windowT": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/sliding_vertical_windowB": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/c6e3e68a8e60493d934f2d46f3ca3045_fbx/Object_2/RootNode/sliding_vertical_windowT": {
+"import/skip_import": true
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1

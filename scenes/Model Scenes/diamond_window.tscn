@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://dkgrowkj5aluy"]
+
+[ext_resource type="PackedScene" uid="uid://cwiirf5ltmyfn" path="res://assets/3d objects/Windows/OtherWindow/scene.gltf" id="1_1cerv"]
+
+[node name="DiamondWindow" instance=ExtResource("1_1cerv")]
+
+[node name="Abandoned_House_Window_Right_Abandoned_House_Modules_Mat_0" parent="Sketchfab_model/386f00d9625f4ebeb34bfda7052c048d_fbx/RootNode/Abandoned_House_Window_Right" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4846524, 0, -1.7170677)

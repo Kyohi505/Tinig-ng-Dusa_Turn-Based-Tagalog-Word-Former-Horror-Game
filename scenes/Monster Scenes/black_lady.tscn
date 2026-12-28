@@ -1,0 +1,20 @@
+[gd_scene load_steps=5 format=3 uid="uid://chf6v2wud8lbh"]
+
+[ext_resource type="Script" uid="uid://8go3vpv2bobb" path="res://scripts/Monster Scripts/black_lady.gd" id="1_kxlhl"]
+[ext_resource type="Script" uid="uid://c3c1idt4p662n" path="res://scripts/enemy_hit_area.gd" id="2_35yjr"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kxlhl"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kxlhl"]
+
+[node name="BlackLady" type="Node3D"]
+script = ExtResource("1_kxlhl")
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="."]
+sprite_frames = SubResource("SpriteFrames_kxlhl")
+
+[node name="EnemyHitArea" type="Area3D" parent="."]
+script = ExtResource("2_35yjr")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="EnemyHitArea"]
+shape = SubResource("BoxShape3D_kxlhl")

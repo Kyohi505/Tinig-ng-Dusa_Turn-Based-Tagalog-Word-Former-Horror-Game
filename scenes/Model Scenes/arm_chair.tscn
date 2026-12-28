@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://c7r0ppyobq8hu"]
+
+[ext_resource type="PackedScene" uid="uid://bb885vbpe0l7i" path="res://assets/3d objects/arm-chair/source/Arm-chair.gltf" id="1_vh6h7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_euvph"]
+size = Vector3(2.3948975, 3.0546265, 1.9715576)
+
+[node name="ArmChair" instance=ExtResource("1_vh6h7")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="9"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2859497, 1.4972371, -0.36773682)
+shape = SubResource("BoxShape3D_euvph")

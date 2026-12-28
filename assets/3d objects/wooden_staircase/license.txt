@@ -1,0 +1,11 @@
+Model Information:
+* title:	Wooden Staircase
+* source:	https://sketchfab.com/3d-models/wooden-staircase-356d5b120ac443de9c6c1a4d5c73fc9b
+* author:	belovv (https://sketchfab.com/zenabelovv)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Wooden Staircase" (https://sketchfab.com/3d-models/wooden-staircase-356d5b120ac443de9c6c1a4d5c73fc9b) by belovv (https://sketchfab.com/zenabelovv) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

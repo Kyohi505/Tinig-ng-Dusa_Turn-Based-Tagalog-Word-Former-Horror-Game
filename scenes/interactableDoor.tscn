@@ -1,0 +1,19 @@
+[gd_scene load_steps=5 format=3 uid="uid://bfwny8q6ntsbd"]
+
+[ext_resource type="Script" uid="uid://dps2trudhh7wp" path="res://scripts/door_area.gd" id="1_ase5v"]
+[ext_resource type="AudioStream" uid="uid://besun71vcubo5" path="res://assets/sounds/locked.wav" id="2_06luv"]
+[ext_resource type="AudioStream" uid="uid://xohuimwhyfju" path="res://assets/sounds/door_to_another.wav" id="3_twkk2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v4bfv"]
+size = Vector3(1.9726563, 3.0200806, 1)
+
+[node name="DoorArea" type="Area3D"]
+transform = Transform3D(2.5000002, -5.538118e-09, -7.0145e-11, 5.5381184e-09, 2.499198, 0.063348696, -7.016722e-11, -0.063348696, 2.499198, 0, 0, 0)
+script = ExtResource("1_ase5v")
+door_sfx = Array[AudioStream]([ExtResource("2_06luv"), ExtResource("3_twkk2")])
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, -7.940934e-23, 0, 4.9630837e-24, 1, 0, 0, 2.2959e-41, 1, -0.046722412, -0.08078003, 0.20761585)
+shape = SubResource("BoxShape3D_v4bfv")
+
+[node name="SFX" type="AudioStreamPlayer" parent="."]
